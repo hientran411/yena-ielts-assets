@@ -1380,8 +1380,14 @@
     document.getElementById("yena-res-advice").innerHTML = lv.advice;
     document.getElementById("yena-cta-zalo-btn").href = YENA_CONFIG.ZALO_URL;
 
-    // Auto-fill LadiPage Form note/result field
+    // Auto-fill LadiPage / Landing Page Form note & expose structured result for Google Sheets
     try {
+      window.__YENA_LAST_RESULT__ = {
+        total: total,
+        listening: lScore,
+        reading: rScore,
+        level: lv.name
+      };
       var summaryText = "IELTS Placement Test: " + total + "/50 (Listening " + lScore + "/30, Reading " + rScore + "/20) - Level: " + lv.name;
       var noteFields = document.querySelectorAll('input[name*="note"], textarea[name*="note"], input[name*="message"], textarea[name*="message"], input[name*="ketqua"], input[name*="result"]');
       noteFields.forEach(function(el) {
@@ -1568,8 +1574,11 @@
 
   <script>
     (function() {
-      // Nếu bạn muốn đổ data tự động về Google Sheets (Apps Script Web App), dán URL vào đây:
-      var FORM_WEBHOOK_URL = "";
+      // ================================================================
+      // DÁN LINK WEB APP GOOGLE APPS SCRIPT CỦA BẠN VÀO DÒNG DƯỚI ĐÂY:
+      // (Có dạng: "https://script.google.com/macros/s/AKfycb.../exec")
+      // ================================================================
+      var FORM_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbxik4HcjCG5bzndk896MmFl9dxLF8fvoiPhYGcVtWsfMeFUwR_fcDePYa3kciApg7dB/exec";
 
       var form = document.getElementById("yena-lead-form");
       var statusEl = document.getElementById("yena-form-status");
@@ -1577,27 +1586,63 @@
 
       form.addEventListener("submit", function(e) {
         e.preventDefault();
+        var btn = form.querySelector('button[type="submit"]');
         var name = document.getElementById("lp-name").value.trim();
         var phone = document.getElementById("lp-phone").value.trim();
         var goal = document.getElementById("lp-goal").value;
         var note = document.getElementById("lp-note").value.trim() || "Chưa nộp bài test";
+        var res = window.__YENA_LAST_RESULT__ || { total: "", listening: "", reading: "", level: "" };
+
+        var payload = {
+          name: name,
+          phone: phone,
+          goal: goal,
+          total: res.total !== "" ? (res.total + "/50") : "",
+          listening: res.listening !== "" ? (res.listening + "/30") : "",
+          reading: res.reading !== "" ? (res.reading + "/20") : "",
+          level: res.level || "",
+          note: note
+        };
+
         var msg = "Đăng ký tư vấn IELTS Yena Đà Lạt\n- Họ tên: " + name + "\n- SĐT/Zalo: " + phone + "\n- Mục tiêu: " + goal + "\n- Kết quả: " + note;
-
-        if (FORM_WEBHOOK_URL) {
-          fetch(FORM_WEBHOOK_URL, {
-            method: "POST",
-            mode: "no-cors",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ name: name, phone: phone, goal: goal, note: note, time: new Date().toISOString() })
-          }).catch(function() {});
-        }
-
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(msg).catch(function() {});
         }
 
-        statusEl.innerHTML = "✓ Đã ghi nhận thông tin &amp; sao chép kết quả của bạn! Bấm nút dưới đây để gửi nhanh qua Zalo cô Yena nhận lịch Test Speaking miễn phí:<br><a href=\"https://zalo.me/0917416191\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;margin-top:8px;color:#18243E;background:#E3C55E;padding:7px 14px;border-radius:8px;text-decoration:none;font-weight:800;\">Mở Zalo 0917 41 61 91 &amp; Dán kết quả →</a>";
-        statusEl.classList.add("show");
+        var origText = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = "Đang gửi thông tin...";
+
+        function finishUI(savedToSheet) {
+          btn.disabled = false;
+          btn.textContent = origText;
+          var head = savedToSheet
+            ? "✓ Đăng ký thành công! Thông tin &amp; kết quả bài test của bạn đã được gửi tới Trung tâm Ngoại ngữ Yena Đà Lạt."
+            : "✓ Đã ghi nhận thông tin &amp; sao chép kết quả của bạn!";
+          statusEl.innerHTML = head +
+            "<br>Giáo viên Yena sẽ liên hệ qua SĐT/Zalo <strong>" + phone.replace(/</g, "&lt;") + "</strong> sớm nhất. Hoặc bạn có thể nhắn trực tiếp ngay:<br>" +
+            "<a href=\"https://zalo.me/0917416191\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;margin-top:8px;color:#18243E;background:#E3C55E;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:800;\">Nhắn Zalo 0917 41 61 91 ngay →</a>";
+          statusEl.classList.add("show");
+          if (savedToSheet) {
+            document.getElementById("lp-name").value = "";
+            document.getElementById("lp-phone").value = "";
+          }
+        }
+
+        if (FORM_WEBHOOK_URL && FORM_WEBHOOK_URL.indexOf("https://script.google.com/") === 0) {
+          fetch(FORM_WEBHOOK_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload)
+          }).then(function() {
+            finishUI(true);
+          }).catch(function() {
+            finishUI(false);
+          });
+        } else {
+          finishUI(false);
+        }
       });
     })();
   </script>
