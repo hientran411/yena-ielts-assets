@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Trình Độ IELTS Đầu Vào Miễn Phí | Trung tâm Ngoại ngữ Yena Đà Lạt</title>
+  <meta name="description" content="Làm bài kiểm tra trình độ IELTS đầu vào (Listening 30 câu + Reading 20 câu) chuẩn định dạng thi máy, chấm điểm tự động kèm giải thích chi tiết từng câu tại Trung tâm Ngoại ngữ Yena Đà Lạt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #1B2430;
+      background: #F4F7FC;
+      line-height: 1.6;
+    }
+    :root {
+      --lp-navy: #18243E;
+      --lp-navy-2: #22345A;
+      --lp-teal: #76C7D4;
+      --lp-yellow: #E3C55E;
+      --lp-coral: #EA7A86;
+      --lp-muted: #5B677A;
+      --lp-border: #DCE3EE;
+    }
+
+    /* Top Nav */
+    .lp-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--lp-border);
+    }
+    .lp-nav-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .lp-nav-logo { display: inline-flex; align-items: center; text-decoration: none; }
+    .lp-nav-logo img { height: 38px; width: auto; display: block; }
+    .lp-nav-links { display: flex; align-items: center; gap: 22px; }
+    .lp-nav-links a {
+      text-decoration: none;
+      color: var(--lp-navy);
+      font-size: 14px;
+      font-weight: 600;
+      transition: opacity 0.15s;
+    }
+    .lp-nav-links a:hover { opacity: 0.72; }
+    .lp-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 11px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+    .lp-cta-btn:active { transform: scale(0.98); }
+    .lp-cta-primary { background: var(--lp-navy); color: #fff; box-shadow: 0 6px 18px rgba(24,36,62,0.18); }
+    .lp-cta-primary:hover { background: var(--lp-navy-2); }
+    .lp-cta-yellow { background: var(--lp-yellow); color: var(--lp-navy); }
+    .lp-cta-yellow:hover { filter: brightness(0.97); }
+    .lp-cta-ghost { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.28); }
+    .lp-cta-ghost:hover { background: rgba(255,255,255,0.2); }
+
+    /* Hero */
+    .lp-hero {
+      background: radial-gradient(circle at 85% 18%, rgba(118,199,212,0.22), transparent 42%),
+                  radial-gradient(circle at 12% 85%, rgba(234,122,134,0.18), transparent 40%),
+                  linear-gradient(135deg, #121D34 0%, #1C2E52 60%, #18243E 100%);
+      color: #fff;
+      padding: 58px 20px 64px;
+    }
+    .lp-hero-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr);
+      gap: 32px;
+      align-items: center;
+    }
+    .lp-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.11);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--lp-yellow);
+      margin-bottom: 16px;
+    }
+    .lp-eyebrow-dots { display: inline-flex; gap: 5px; }
+    .lp-eyebrow-dots i { width: 7px; height: 7px; border-radius: 50%; display: block; }
+    .lp-hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.2;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .lp-hero h1 span { color: var(--lp-yellow); }
+    .lp-hero-sub {
+      margin: 0 0 24px;
+      font-size: 15.5px;
+      color: rgba(255,255,255,0.86);
+      max-width: 580px;
+      line-height: 1.68;
+    }
+    .lp-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+    .lp-hero-actions .lp-cta-btn { padding: 13px 22px; font-size: 15px; }
+    .lp-trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.82);
+    }
+    .lp-hero-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 20px;
+      padding: 24px;
+      backdrop-filter: blur(8px);
+    }
+    .lp-hero-card h3 { margin: 0 0 14px; font-size: 16px; font-weight: 800; color: var(--lp-teal); }
+    .lp-spec-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+    .lp-spec-list li {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: 14px; color: rgba(255,255,255,0.92); line-height: 1.5;
+    }
+    .lp-spec-badge {
+      min-width: 26px; height: 26px; border-radius: 8px;
+      background: rgba(227,197,94,0.2); color: var(--lp-yellow);
+      display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12.5px;
+    }
+
+    /* Sections */
+    .lp-section { padding: 54px 20px; }
+    .lp-container { max-width: 1100px; margin: 0 auto; }
+    .lp-sec-title { text-align: center; margin-bottom: 30px; }
+    .lp-sec-title h2 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 30px); color: var(--lp-navy); font-weight: 900; }
+    .lp-sec-title p { margin: 0 auto; max-width: 640px; color: var(--lp-muted); font-size: 15px; }
+
+    /* Benefits 3-col */
+    .lp-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .lp-info-card {
+      background: #fff;
+      border: 1px solid var(--lp-border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 6px 20px rgba(24,36,62,0.04);
+    }
+    .lp-info-icon {
+      width: 42px; height: 42px; border-radius: 12px;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 20px; margin-bottom: 12px;
+    }
+    .lp-info-card h3 { margin: 0 0 6px; font-size: 16.5px; color: var(--lp-navy); font-weight: 800; }
+    .lp-info-card p { margin: 0; font-size: 14px; color: var(--lp-muted); line-height: 1.6; }
+
+    /* Test Section */
+    .lp-test-sec { padding: 16px 16px 54px; }
+
+    /* Placement Levels 4-col */
+    .lp-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+    .lp-level-card {
+      background: #fff; border: 1px solid var(--lp-border); border-radius: 16px;
+      padding: 20px 18px; display: flex; flex-direction: column; gap: 6px;
+      border-top: 4px solid var(--lp-navy);
+    }
+    .lp-level-card.lv1 { border-top-color: var(--lp-coral); }
+    .lp-level-card.lv2 { border-top-color: var(--lp-yellow); }
+    .lp-level-card.lv3 { border-top-color: var(--lp-teal); }
+    .lp-level-card.lv4 { border-top-color: var(--lp-navy); }
+    .lp-lv-score { font-size: 12.5px; font-weight: 800; color: var(--lp-muted); text-transform: uppercase; }
+    .lp-lv-name { font-size: 20px; font-weight: 900; color: var(--lp-navy); }
+    .lp-lv-desc { font-size: 13.5px; color: var(--lp-muted); line-height: 1.55; }
+
+    /* Form Section */
+    .lp-form-sec { background: #fff; border-top: 1px solid var(--lp-border); border-bottom: 1px solid var(--lp-border); }
+    .lp-form-grid {
+      max-width: 1000px; margin: 0 auto;
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+      gap: 32px; align-items: start;
+    }
+    .lp-form-copy h2 { margin: 0 0 10px; font-size: 26px; color: var(--lp-navy); font-weight: 900; line-height: 1.25; }
+    .lp-form-copy p { margin: 0 0 18px; color: var(--lp-muted); font-size: 14.5px; }
+    .lp-contact-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: var(--lp-navy); font-weight: 600; }
+    .lp-form-box {
+      background: #F7F9FD; border: 1.5px solid var(--lp-border);
+      border-radius: 18px; padding: 24px;
+    }
+    .lp-field-group { margin-bottom: 13px; }
+    .lp-field-group label { display: block; font-size: 13px; font-weight: 700; color: var(--lp-navy); margin-bottom: 5px; }
+    .lp-field-group input, .lp-field-group select, .lp-field-group textarea {
+      width: 100%; padding: 11px 13px; border: 1.5px solid #CBD5E1;
+      border-radius: 10px; font-size: 14px; font-family: inherit; background: #fff; color: #1B2430; outline: none;
+    }
+    .lp-field-group input:focus, .lp-field-group select:focus, .lp-field-group textarea:focus {
+      border-color: var(--lp-navy); box-shadow: 0 0 0 3px rgba(118,199,212,0.25);
+    }
+    .lp-form-status {
+      display: none; margin-top: 12px; padding: 12px 14px; border-radius: 10px;
+      background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; font-size: 13.5px; font-weight: 600;
+    }
+    .lp-form-status.show { display: block; }
+
+    /* Footer */
+    .lp-footer {
+      background: var(--lp-navy);
+      color: rgba(255,255,255,0.82);
+      padding: 36px 20px;
+      font-size: 13.5px;
+    }
+    .lp-footer-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .lp-footer-logo { background: #fff; padding: 7px 14px; border-radius: 12px; display: inline-block; }
+    .lp-footer-logo img { height: 34px; width: auto; display: block; }
+    .lp-footer a { color: var(--lp-yellow); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 900px) {
+      .lp-hero-inner, .lp-form-grid { grid-template-columns: 1fr; }
+      .lp-grid-3 { grid-template-columns: 1fr; }
+      .lp-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .lp-nav-links { display: none; }
+    }
+    @media (max-width: 540px) {
+      .lp-grid-4 { grid-template-columns: 1fr; }
+      .lp-hero { padding: 38px 16px 46px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="lp-nav">
+    <div class="lp-nav-inner">
+      <a href="#top" class="lp-nav-logo" aria-label="Yena Language Center">
+        <img src="data:image/jpeg;base64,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" alt="Yena Language Center Đà Lạt">
+      </a>
+      <nav class="lp-nav-links">
+        <a href="#cau-truc">Cấu trúc đề</a>
+        <a href="#lam-bai-test">Làm bài Test</a>
+        <a href="#thang-diem">Thang xếp lớp</a>
+        <a href="#SECTION_FORM">Tư vấn lộ trình</a>
+      </nav>
+      <a href="#lam-bai-test" class="lp-cta-btn lp-cta-primary">Bắt đầu Test ngay →</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="lp-hero">
+    <div class="lp-hero-inner">
+      <div>
+        <div class="lp-eyebrow">
+          <span class="lp-eyebrow-dots">
+            <i style="background:#76C7D4"></i><i style="background:#E3C55E"></i><i style="background:#EA7A86"></i>
+          </span>
+          YENA LANGUAGE CENTER ĐÀ LẠT
+        </div>
+        <h1>Test Trình Độ <span>IELTS Đầu Vào</span> Miễn Phí — Chuẩn Thi Máy</h1>
+        <p class="lp-hero-sub">
+          Đánh giá chính xác năng lực <strong>Listening &amp; Reading (50 câu – 50 phút)</strong> với giao diện trực quan chuẩn Computer-Delivered IELTS. Chấm điểm tự động theo quy chuẩn giới hạn từ &amp; viết hoa, kèm <strong>giải thích chi tiết từng câu</strong> ngay khi nộp bài.
+        </p>
+        <div class="lp-hero-actions">
+          <a href="#lam-bai-test" class="lp-cta-btn lp-cta-yellow">Làm bài Test miễn phí ngay ↓</a>
+          <a href="https://zalo.me/0917416191" target="_blank" rel="noopener" class="lp-cta-btn lp-cta-ghost">Nhắn Zalo tư vấn (0917 41 61 91)</a>
+        </div>
+        <div class="lp-trust-row">
+          <span>✓ Hoàn toàn miễn phí</span>
+          <span>✓ Chấm điểm &amp; xếp lớp tức thì</span>
+          <span>✓ Tặng kèm Test Speaking 1-1 tại Đà Lạt / Online</span>
+        </div>
+      </div>
+
+      <div class="lp-hero-card">
+        <h3>Cấu trúc bài kiểm tra đầu vào (50 phút)</h3>
+        <ul class="lp-spec-list">
+          <li><span class="lp-spec-badge">L</span><div><strong>I. Listening (20 phút – 30 câu):</strong> Form Completion, Table &amp; Sentence Completion, Multiple Choice &amp; Matching kèm trình phát audio chuẩn chỉnh tốc độ.</div></li>
+          <li><span class="lp-spec-badge">R</span><div><strong>II. Reading (30 phút – 20 câu):</strong> 3 bài đọc phân bậc từ cơ bản đến học thuật (chia 2 cột song song chuẩn phòng thi máy).</div></li>
+          <li><span class="lp-spec-badge">★</span><div><strong>Kết quả &amp; Giải thích chi tiết:</strong> Xếp chính xác 1 trong 4 cấp độ (Foundation → Advanced) và xem lý do đúng/sai từng câu.</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section id="cau-truc" class="lp-section">
+    <div class="lp-container">
+      <div class="lp-sec-title">
+        <h2>Vì sao nên kiểm tra đầu vào tại Yena Đà Lạt?</h2>
+        <p>Biết rõ điểm mạnh – lỗ hổng của bản thân ngay hôm nay giúp bạn tiết kiệm hàng tháng học sai lộ trình.</p>
+      </div>
+      <div class="lp-grid-3">
+        <div class="lp-info-card">
+          <div class="lp-info-icon" style="background:#E6F7FA;">🎧</div>
+          <h3>Trải nghiệm chuẩn thi IELTS trên máy</h3>
+          <p>Toàn bộ đề hiển thị bằng chữ sắc nét, ô điền trực tiếp trong form/bảng và bài đọc chia đôi màn hình giúp tập trung tối đa.</p>
+        </div>
+        <div class="lp-info-card">
+          <div class="lp-info-icon" style="background:#FEF9E7;">✅</div>
+          <h3>Chấm điểm chuẩn mực &amp; giải thích đủ 50 câu</h3>
+          <p>Áp dụng đúng luật giới hạn số từ và quy tắc viết hoa tên riêng/tháng của IELTS, kèm phân tích từ loại và bẫy đề ở mỗi câu.</p>
+        </div>
+        <div class="lp-info-card">
+          <div class="lp-info-icon" style="background:#FDEDF0;">🎯</div>
+          <h3>Tặng kèm đánh giá Speaking &amp; Writing 1-1</h3>
+          <p>Sau khi có điểm Listening &amp; Reading, giáo viên Yena hỗ trợ kiểm tra thêm Speaking &amp; Writing 1-1 miễn phí để chốt lộ trình cá nhân.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Interactive Test Section -->
+  <section id="lam-bai-test" class="lp-test-sec">
+    <!-- ============================================================
+  YENA LANGUAGE CENTER ĐÀ LẠT — IELTS PLACEMENT TEST (V2 - NATIVE CDI)
+  Dán toàn bộ khối này vào phần tử "Mã HTML" trên LadiPage.
+  100% Native HTML (không dùng ảnh scan), có sẵn Logo Yena, chấm điểm chuẩn IELTS & giải thích 50/50 câu.
+============================================================ -->
+<div id="yena-ielts-root" class="yena-app">
+  <style>
+    .yena-app, .yena-app * { box-sizing: border-box; font-family: 'Be Vietnam Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .yena-app {
+      --navy: #18243E;
+      --navy-2: #22345A;
+      --teal: #76C7D4;
+      --yellow: #E3C55E;
+      --coral: #EA7A86;
+      --bg: #F5F7FB;
+      --card: #FFFFFF;
+      --text: #1B2430;
+      --muted: #5B677A;
+      --border: #DCE3EE;
+      --ok: #059669;
+      --ok-bg: #ECFDF5;
+      --bad: #DC2626;
+      --bad-bg: #FEF2F2;
+      --warn-bg: #FFFBEB;
+      --warn-border: #F59E0B;
+      max-width: 1080px;
+      margin: 0 auto;
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 14px 40px rgba(24, 36, 62, 0.09);
+    }
+
+    /* Header */
+    .yena-header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+      color: #fff;
+      padding: 16px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .yena-brand-row { display: flex; align-items: center; gap: 14px; }
+    .yena-logo-pill {
+      background: #fff;
+      padding: 6px 12px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.16);
+      flex-shrink: 0;
+    }
+    .yena-logo-pill img { height: 34px; width: auto; display: block; }
+    .yena-brand-text { display: flex; flex-direction: column; gap: 2px; }
+    .yena-brand-title { font-size: 18px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.2; }
+    .yena-brand-sub { font-size: 12.5px; color: rgba(255,255,255,0.8); }
+
+    .yena-stats { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .yena-pill {
+      background: rgba(255,255,255,0.13);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #fff;
+    }
+    .yena-pill.warn { background: rgba(234, 122, 134, 0.28); border-color: var(--coral); color: #FFE8EB; }
+
+    /* Intro */
+    .yena-intro { padding: 30px 24px; background: var(--card); text-align: center; }
+    .yena-intro-logo { height: 52px; width: auto; margin: 0 auto 14px; display: block; }
+    .yena-intro h2 { margin: 0 0 10px; font-size: 24px; color: var(--navy); font-weight: 800; }
+    .yena-intro p { margin: 0 auto 20px; max-width: 660px; color: var(--muted); font-size: 14.5px; line-height: 1.65; }
+    .yena-meta-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px; max-width: 660px; margin: 0 auto 18px;
+    }
+    .yena-meta-box {
+      background: var(--bg); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px 10px;
+    }
+    .yena-meta-box strong { display: block; font-size: 18px; color: var(--navy); }
+    .yena-meta-box span { font-size: 12.5px; color: var(--muted); }
+    .yena-rule-note {
+      max-width: 660px; margin: 0 auto 22px; background: #F0F9FF;
+      border: 1px solid #BAE6FD; border-radius: 12px; padding: 11px 14px;
+      font-size: 13px; color: #0C4A6E; text-align: left; line-height: 1.55;
+    }
+
+    /* Buttons */
+    .yena-btn {
+      appearance: none; border: none; border-radius: 12px; padding: 12px 22px;
+      font-size: 14.5px; font-weight: 700; cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.15s ease, background 0.15s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      text-decoration: none;
+    }
+    .yena-btn:active { transform: scale(0.98); }
+    .yena-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .yena-btn-primary { background: var(--navy); color: #fff; box-shadow: 0 6px 16px rgba(24,36,62,0.18); }
+    .yena-btn-primary:hover:not(:disabled) { background: var(--navy-2); }
+    .yena-btn-accent { background: var(--yellow); color: var(--navy); }
+    .yena-btn-coral { background: var(--coral); color: #fff; }
+    .yena-btn-outline { background: #fff; color: var(--navy); border: 1.5px solid var(--border); }
+    .yena-btn-outline:hover:not(:disabled) { border-color: var(--navy); }
+    .yena-btn-sm { padding: 8px 14px; font-size: 13px; border-radius: 10px; }
+
+    /* Tabs */
+    .yena-tabs-wrap {
+      background: #fff; border-bottom: 1px solid var(--border);
+      padding: 10px 16px; display: flex; gap: 8px; overflow-x: auto;
+      position: sticky; top: 0; z-index: 20;
+    }
+    .yena-tab {
+      border: 1.5px solid var(--border); background: var(--bg); color: var(--muted);
+      padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 700;
+      cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .yena-tab .yena-count {
+      background: rgba(24,36,62,0.08); color: var(--navy);
+      padding: 2px 7px; border-radius: 999px; font-size: 11px;
+    }
+    .yena-tab.active { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .yena-tab.active .yena-count { background: rgba(255,255,255,0.2); color: var(--yellow); }
+
+    /* Body & Sections */
+    .yena-body { padding: 20px; }
+    .yena-section { display: none; }
+    .yena-section.active { display: block; }
+    .yena-sec-head { margin-bottom: 16px; }
+    .yena-sec-head h3 { margin: 0 0 6px; font-size: 19px; color: var(--navy); font-weight: 800; }
+    .yena-sec-head p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
+    .yena-limit-badge {
+      display: inline-block; margin-top: 8px; background: #FEF3C7; color: #92400E;
+      border: 1px solid #FDE68A; border-radius: 8px; padding: 4px 10px;
+      font-size: 12.5px; font-weight: 800;
+    }
+
+    /* Audio Card */
+    .yena-audio-card {
+      background: var(--navy); color: #fff; border-radius: 14px;
+      padding: 14px 16px; margin-bottom: 18px;
+    }
+    .yena-audio-top {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 8px; margin-bottom: 10px; font-size: 13px; font-weight: 700;
+    }
+    .yena-speed-btns { display: flex; gap: 6px; }
+    .yena-speed-btn {
+      background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22);
+      color: #fff; border-radius: 8px; padding: 4px 9px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .yena-speed-btn.active { background: var(--teal); color: var(--navy); border-color: var(--teal); }
+    .yena-audio-card audio { width: 100%; height: 40px; border-radius: 8px; }
+
+    /* Native IELTS Exam Paper Cards */
+    .yena-paper {
+      background: #fff; border: 1.5px solid #CBD5E1; border-radius: 16px;
+      overflow: hidden; margin-bottom: 18px; box-shadow: 0 4px 16px rgba(24,36,62,0.04);
+    }
+    .yena-paper-banner {
+      background: #EEF2F8; border-bottom: 1.5px solid #CBD5E1;
+      padding: 14px 20px; text-align: center;
+      font-size: 18px; font-weight: 800; color: var(--navy); letter-spacing: 0.01em;
+    }
+    .yena-paper-body { padding: 18px 20px; }
+    .yena-example-bar {
+      background: #F8FAFC; border-bottom: 1px dashed #CBD5E1;
+      padding: 12px 20px; font-size: 14px; color: var(--muted);
+    }
+    .yena-example-bar em { color: var(--navy); font-weight: 600; }
+
+    /* Form Completion Grid (Listening Ex 1) */
+    .yena-form-subhead {
+      font-size: 14.5px; font-weight: 800; color: var(--navy);
+      margin: 18px 0 10px; padding-top: 12px; border-top: 1px solid #E2E8F0;
+    }
+    .yena-form-row {
+      display: grid; grid-template-columns: 200px 1fr; gap: 10px 16px;
+      align-items: baseline; padding: 7px 0; font-size: 14.5px; line-height: 1.7;
+    }
+    .yena-form-label { font-weight: 700; color: var(--navy); }
+    .yena-form-val { color: var(--text); }
+    .yena-form-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+
+    /* Inline Blank Input */
+    .yena-blank-wrap {
+      display: inline-flex; align-items: center; gap: 5px;
+      vertical-align: middle; margin: 2px 4px;
+    }
+    .yena-bnum {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 24px; height: 24px; padding: 0 5px; border-radius: 6px;
+      background: var(--navy); color: #fff; font-size: 12px; font-weight: 800;
+    }
+    .yena-inline-input {
+      width: 148px; max-width: 100%;
+      border: 1.5px solid #94A3B8; background: #F8FAFC; color: var(--navy);
+      border-radius: 8px; padding: 5px 9px; font-size: 14px; font-weight: 700;
+      outline: none; transition: all 0.15s ease;
+    }
+    .yena-inline-input:focus { border-color: var(--navy); background: #fff; box-shadow: 0 0 0 3px rgba(118,199,212,0.28); }
+    .yena-inline-input.wide { width: 195px; }
+    .yena-inline-input.is-correct { border-color: var(--ok); background: var(--ok-bg); color: #065F46; }
+    .yena-inline-input.is-wrong { border-color: var(--bad); background: var(--bad-bg); color: #991B1B; }
+
+    /* Responsive Table (Listening Ex 2) */
+    .yena-table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .yena-table {
+      width: 100%; border-collapse: collapse; min-width: 680px; font-size: 14px; line-height: 1.65;
+    }
+    .yena-table th {
+      background: #F1F5F9; color: var(--navy); font-weight: 800; text-align: left;
+      padding: 11px 12px; border: 1px solid #CBD5E1;
+    }
+    .yena-table td {
+      padding: 12px; border: 1px solid #CBD5E1; vertical-align: top; background: #fff;
+    }
+    .yena-table td:first-child { font-weight: 700; color: var(--navy); background: #FAFBFD; width: 17%; }
+
+    /* Sentence Completion List */
+    .yena-sent-list { display: flex; flex-direction: column; gap: 12px; }
+    .yena-sent-item {
+      background: #FAFBFD; border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px 14px; font-size: 14.5px; line-height: 1.8;
+    }
+
+    /* Matching & Multiple Choice */
+    .yena-mc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .yena-mc-card {
+      background: #fff; border: 1.5px solid var(--border); border-radius: 14px;
+      padding: 14px 16px; margin-bottom: 12px;
+    }
+    .yena-mc-grid .yena-mc-card { margin-bottom: 0; }
+    .yena-mc-card.is-correct { border-color: var(--ok); background: var(--ok-bg); }
+    .yena-mc-card.is-wrong { border-color: var(--bad); background: var(--bad-bg); }
+    .yena-mc-q { font-size: 14.5px; font-weight: 700; color: var(--navy); margin: 0 0 10px; line-height: 1.45; }
+    .yena-mc-opts { display: flex; flex-direction: column; gap: 7px; }
+    .yena-mc-opt {
+      display: flex; align-items: flex-start; gap: 9px; padding: 9px 12px;
+      border: 1.5px solid var(--border); border-radius: 10px; background: var(--bg);
+      cursor: pointer; font-size: 14px; line-height: 1.4; text-align: left; color: var(--text);
+    }
+    .yena-mc-opt:hover { border-color: var(--navy); }
+    .yena-mc-opt.selected { background: var(--navy); color: #fff; border-color: var(--navy); }
+
+    /* Staff Reference Box (Listening Ex 3 Q15-17) */
+    .yena-staff-box {
+      display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center;
+      background: #F8FAFC; border: 1.5px solid var(--navy); border-radius: 12px;
+      padding: 12px 16px; margin-bottom: 14px; font-size: 14px;
+    }
+    .yena-staff-box span strong { color: var(--navy); margin-right: 4px; }
+    .yena-match-row {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; padding: 10px 14px; background: #FAFBFD; border: 1.5px solid var(--border);
+      border-radius: 12px; margin-bottom: 8px;
+    }
+    .yena-match-row.is-correct { border-color: var(--ok); background: var(--ok-bg); }
+    .yena-match-row.is-wrong { border-color: var(--bad); background: var(--bad-bg); }
+    .yena-match-label { font-size: 14.5px; font-weight: 600; color: var(--text); display: flex; align-items: center; gap: 8px; }
+    .yena-choice-row { display: flex; gap: 6px; flex-wrap: wrap; }
+    .yena-choice-pill {
+      border: 1.5px solid #CBD5E1; background: #fff; color: var(--navy);
+      min-width: 36px; height: 34px; border-radius: 8px; font-size: 13.5px; font-weight: 800; cursor: pointer;
+    }
+    .yena-choice-pill.selected { background: var(--navy); color: #fff; border-color: var(--navy); }
+
+    /* Reading Split Layout (Computer-Delivered IELTS style) */
+    .yena-split {
+      display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 18px; align-items: start;
+    }
+    .yena-passage-pane {
+      background: #fff; border: 1.5px solid var(--border); border-top: 4px solid var(--teal);
+      border-radius: 14px; padding: 18px 20px; line-height: 1.75; font-size: 14.5px; color: #243041;
+      max-height: 680px; overflow-y: auto; position: sticky; top: 64px;
+    }
+    .yena-passage-pane h4 { margin: 0 0 6px; font-size: 19px; color: var(--navy); font-weight: 800; }
+    .yena-passage-sub { font-style: italic; color: var(--muted); margin: 0 0 14px; font-size: 14px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .yena-passage-pane p { margin: 0 0 12px; }
+    .yena-passage-pane p:last-child { margin-bottom: 0; }
+
+    /* Notes/Flowchart Cards (Reading Ex 3 Q6-9 — zero horizontal scroll) */
+    .yena-flow-card {
+      background: #FAFBFD; border: 1.5px solid #CBD5E1; border-radius: 12px;
+      padding: 12px 14px; margin-bottom: 10px;
+    }
+    .yena-flow-card:last-child { margin-bottom: 0; }
+    .yena-flow-head {
+      font-size: 13.5px; font-weight: 800; color: var(--navy);
+      text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 8px;
+    }
+    .yena-flow-steps { display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.65; }
+    .yena-flow-step {
+      background: #fff; border: 1px solid var(--border); border-radius: 9px;
+      padding: 8px 11px;
+    }
+    .yena-flow-down { text-align: center; font-weight: 900; color: var(--teal); font-size: 15px; line-height: 1; }
+
+    /* Review Feedback & Explanations Drawer */
+    .yena-review-box {
+      display: none; margin-top: 16px; background: #fff;
+      border: 1.5px solid var(--border); border-radius: 14px; padding: 16px;
+    }
+    .yena-review-box.show { display: block; }
+    .yena-review-title { font-size: 15px; font-weight: 800; color: var(--navy); margin: 0 0 12px; display: flex; align-items: center; gap: 6px; }
+    .yena-rev-item {
+      border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; font-size: 13.5px; line-height: 1.55;
+      border: 1px solid var(--border);
+    }
+    .yena-rev-item:last-child { margin-bottom: 0; }
+    .yena-rev-item.ok { background: var(--ok-bg); border-color: #A7F3D0; }
+    .yena-rev-item.bad { background: var(--bad-bg); border-color: #FECACA; }
+    .yena-rev-item.cap { background: var(--warn-bg); border-color: #FCD34D; }
+    .yena-rev-head { font-weight: 800; margin-bottom: 3px; }
+    .yena-rev-item.ok .yena-rev-head { color: #065F46; }
+    .yena-rev-item.bad .yena-rev-head { color: #991B1B; }
+    .yena-rev-item.cap .yena-rev-head { color: #92400E; }
+    .yena-rev-exp { color: #334155; font-size: 13px; }
+
+    /* Footer Nav */
+    .yena-footer-nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; padding: 14px 20px; background: #fff; border-top: 1px solid var(--border); flex-wrap: wrap;
+    }
+
+    /* Result Panel */
+    .yena-result { display: none; padding: 26px 22px; background: #fff; }
+    .yena-result.show { display: block; }
+    .yena-result-hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+      color: #fff; border-radius: 18px; padding: 24px 20px; text-align: center; margin-bottom: 18px;
+    }
+    .yena-level-badge {
+      display: inline-block; background: var(--yellow); color: var(--navy);
+      padding: 6px 16px; border-radius: 999px; font-size: 13px; font-weight: 800;
+      letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 10px;
+    }
+    .yena-score-big { font-size: 46px; font-weight: 900; line-height: 1.05; margin: 4px 0 6px; }
+    .yena-score-sub { font-size: 14px; color: rgba(255,255,255,0.85); }
+    .yena-breakdown { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .yena-bk-box { background: var(--bg); border: 1px solid var(--border); border-radius: 14px; padding: 14px; text-align: center; }
+    .yena-bk-box strong { display: block; font-size: 22px; color: var(--navy); }
+    .yena-bk-box span { font-size: 13px; color: var(--muted); }
+    .yena-advice-box {
+      background: #F0FDFA; border: 1px solid #99F6E4; border-radius: 14px;
+      padding: 16px; margin-bottom: 18px; font-size: 14px; line-height: 1.65; color: #134E4A;
+    }
+    .yena-cta-row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+
+    .yena-hidden { display: none !important; }
+
+    @media (max-width: 820px) {
+      .yena-split { grid-template-columns: 1fr; }
+      .yena-passage-pane { position: static; max-height: 360px; }
+      .yena-mc-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .yena-header { padding: 14px; }
+      .yena-body { padding: 14px; }
+      .yena-form-row { grid-template-columns: 1fr; gap: 3px; }
+      .yena-meta-grid { grid-template-columns: 1fr; }
+      .yena-inline-input { width: 132px; }
+      .yena-inline-input.wide { width: 165px; }
+      .yena-brand-title { font-size: 16px; }
+      .yena-logo-pill img { height: 28px; }
+    }
+  </style>
+
+  <!-- Header -->
+  <div class="yena-header">
+    <div class="yena-brand-row">
+      <div class="yena-logo-pill">
+        <img class="yena-logo-img" alt="Yena Language Center">
+      </div>
+      <div class="yena-brand-text">
+        <div class="yena-brand-title">IELTS Placement Test</div>
+        <div class="yena-brand-sub">Trung tâm Ngoại ngữ Yena Đà Lạt • 21 Khu Đồi Trà (Ngã 5 Đại học)</div>
+      </div>
+    </div>
+    <div class="yena-stats">
+      <div class="yena-pill" id="yena-progress-pill">Đã làm: 0 / 50</div>
+      <div class="yena-pill" id="yena-timer-pill">⏱ 50:00</div>
+    </div>
+  </div>
+
+  <!-- Intro Screen -->
+  <div id="yena-intro" class="yena-intro">
+    <img class="yena-intro-logo yena-logo-img" alt="Yena Language Center">
+    <h2>Kiểm tra trình độ IELTS đầu vào chuẩn định dạng thi máy</h2>
+    <p>Bài đánh giá năng lực gồm <strong>Listening (30 câu)</strong> và <strong>Reading (20 câu)</strong> giúp xác định chính xác cấp độ hiện tại (Foundation → Advanced). Hệ thống tự động chấm điểm và hiển thị <strong>đáp án kèm giải thích chi tiết từng câu</strong> ngay sau khi nộp bài.</p>
+    <div class="yena-meta-grid">
+      <div class="yena-meta-box"><strong>50 câu</strong><span>30 Listening + 20 Reading</span></div>
+      <div class="yena-meta-box"><strong>50 phút</strong><span>20' Nghe · 30' Đọc</span></div>
+      <div class="yena-meta-box"><strong>Chấm & Giải thích</strong><span>Xếp lớp & tư vấn lộ trình</span></div>
+    </div>
+    <div class="yena-rule-note">
+      <strong>📌 Lưu ý quy tắc chấm điểm chuẩn IELTS:</strong> Tuân thủ đúng giới hạn số từ từng phần (VD: <em>ONE WORD AND/OR A NUMBER</em>) và <strong>viết hoa chữ cái đầu</strong> đối với tháng trong năm (VD: <em>May, August</em>) và tên riêng (họ, tên đường).
+    </div>
+    <button type="button" class="yena-btn yena-btn-primary" id="yena-start-btn">Bắt đầu làm bài ngay →</button>
+  </div>
+
+  <!-- Quiz Workspace -->
+  <div id="yena-quiz-area" class="yena-hidden">
+    <div class="yena-tabs-wrap" id="yena-tabs"></div>
+    <div class="yena-body" id="yena-sections"></div>
+    <div class="yena-footer-nav">
+      <button type="button" class="yena-btn yena-btn-outline yena-btn-sm" id="yena-prev-btn">← Phần trước</button>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button type="button" class="yena-btn yena-btn-outline yena-btn-sm" id="yena-next-btn">Phần tiếp theo →</button>
+        <button type="button" class="yena-btn yena-btn-coral yena-btn-sm" id="yena-submit-btn">Nộp bài & Chấm điểm</button>
+        <button type="button" class="yena-btn yena-btn-primary yena-btn-sm yena-hidden" id="yena-back-result-btn">← Quay lại bảng điểm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Result Panel -->
+  <div id="yena-result" class="yena-result">
+    <div class="yena-result-hero">
+      <div class="yena-level-badge" id="yena-res-level">LEVEL</div>
+      <div class="yena-score-big" id="yena-res-total">0 / 50</div>
+      <div class="yena-score-sub" id="yena-res-subtitle"></div>
+    </div>
+    <div class="yena-breakdown">
+      <div class="yena-bk-box"><strong id="yena-res-listening">0 / 30</strong><span>Kỹ năng Listening</span></div>
+      <div class="yena-bk-box"><strong id="yena-res-reading">0 / 20</strong><span>Kỹ năng Reading</span></div>
+    </div>
+    <div class="yena-advice-box" id="yena-res-advice"></div>
+    <div class="yena-cta-row">
+      <button type="button" class="yena-btn yena-btn-primary" id="yena-cta-form-btn">Nhận tư vấn lộ trình & Test Speaking miễn phí</button>
+      <a class="yena-btn yena-btn-accent" id="yena-cta-zalo-btn" target="_blank" rel="noopener">Nhắn Zalo gửi kết quả (0917 41 61 91)</a>
+      <button type="button" class="yena-btn yena-btn-outline" id="yena-review-btn">Xem chi tiết đáp án & giải thích</button>
+      <button type="button" class="yena-btn yena-btn-outline" id="yena-retry-btn">Làm lại bài test</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  /* ==============================================================
+     CẤU HÌNH NHANH CHO LADIPAGE:
+     1. ASSET_BASE_URL: Link thư mục chứa 3 file audio .mp3 trên GitHub Pages / hosting
+     2. FORM_SECTION_SELECTOR: ID của Section chứa Form đăng ký trên LadiPage (VD: "#SECTION12")
+     3. ZALO_URL: Link Zalo tư vấn
+  ============================================================== */
+  var YENA_CONFIG = {
+    ASSET_BASE_URL: "https://hientran411.github.io/yena-ielts-assets/assets/",
+    FORM_SECTION_SELECTOR: "#SECTION_FORM",
+    ZALO_URL: "https://zalo.me/0917416191"
+  };
+
+  var YENA_LOGO_URI = "data:image/jpeg;base64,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";
+  document.querySelectorAll("#yena-ielts-root .yena-logo-img").forEach(function(im) { im.src = YENA_LOGO_URI; });
+
+  var ITEMS = {"L1": {"no": "1", "skill": "listening", "answers": ["white"], "explain": "[Tính từ – Adjective] Đứng trước danh từ 'stripes' để mô tả màu sắc đường sọc trên vali → 'white'."}, "L2": {"no": "2", "skill": "listening", "answers": ["office"], "explain": "[Danh từ bổ nghĩa – Noun] Đứng trước 'keys' để xác định loại chìa khóa (chìa khóa văn phòng) → 'office'."}, "L3": {"no": "3", "skill": "listening", "answers": ["camera"], "explain": "[Danh từ số ít – Singular Noun] Đứng sau mạo từ 'a' để chỉ đồ vật đựng trong hộp → 'camera'."}, "L4": {"no": "4", "skill": "listening", "answers": ["umbrella"], "explain": "[Danh từ số ít – Singular Noun] Đứng sau 'a blue' chỉ vật dụng màu xanh → 'umbrella'."}, "L5": {"no": "5", "skill": "listening", "requireCap": true, "answers": ["13th May", "13 May", "May 13", "May 13th"], "explain": "[Ngày & Tháng – 1 số + 1 từ] Đề giới hạn ONE WORD AND/OR A NUMBER nên bắt buộc ghi số '13'/'13th' (không viết chữ 'thirteenth' vì thành 2 từ). Tháng 'May' bắt buộc viết hoa chữ cái đầu."}, "L6": {"no": "6", "skill": "listening", "answers": ["airport"], "explain": "[Danh từ chỉ địa điểm – Place Noun] Đứng sau 'from the' chỉ điểm xuất phát của hành trình → 'airport'."}, "L7": {"no": "7", "skill": "listening", "answers": ["taxi"], "explain": "[Danh từ chỉ phương tiện – Transport Noun] Đứng sau 'in a' chỉ phương tiện nơi để quên vali → 'taxi'."}, "L8": {"no": "8", "skill": "listening", "requireCap": true, "answers": ["Docherty"], "explain": "[Tên riêng – Surname] Họ của người gọi điện được đánh vần từng chữ trong băng nghe. Tên riêng bắt buộc viết hoa chữ cái đầu → 'Docherty'."}, "L9": {"no": "9", "skill": "listening", "requireCap": true, "answers": ["River"], "explain": "[Tên đường – Street Name] Đứng trước 'Rd' (Road). Tên đường là danh từ riêng nên bắt buộc viết hoa chữ cái đầu → 'River'."}, "L10": {"no": "10", "skill": "listening", "normalize": "digits", "answers": ["07979605437"], "explain": "[Số điện thoại – Phone Number] Nghe kỹ các cụm số và chú ý cách đọc số lặp trong tiếng Anh → '07979605437'."}, "L11": {"no": "1", "skill": "listening", "normalize": "time", "answers": ["7.30", "7:30"], "explain": "[Giờ – Number] Đề giới hạn NO MORE THAN ONE WORD AND/OR A NUMBER nên ghi dạng số '7.30' hoặc '7:30' (không viết chữ 'seven thirty' vì vượt quá 1 từ)."}, "L12": {"no": "2", "skill": "listening", "answers": ["pencils"], "explain": "[Danh từ số nhiều – Plural Noun] Đứng sau 'set of' chỉ bộ dụng cụ vẽ cần mang theo → 'pencils' (lưu ý phải có 's')."}, "L13": {"no": "3", "skill": "listening", "answers": ["top"], "explain": "[Danh từ chỉ vị trí – Position Noun] Cấu trúc 'at the ___ of the building' chỉ vị trí phòng học ở tầng trên cùng → 'top'."}, "L14": {"no": "4", "skill": "listening", "requireCap": true, "answers": ["August"], "explain": "[Tháng trong năm – Month] Đứng sau 'starts in' chỉ tháng khai giảng. Tháng trong tiếng Anh bắt buộc viết hoa chữ cái đầu → 'August'."}, "L15": {"no": "5", "skill": "listening", "answers": ["instructions"], "explain": "[Danh từ số nhiều – Plural Noun] Thứ học viên cần mang theo cho máy ảnh (sách hướng dẫn sử dụng) → 'instructions' (có 's')."}, "L16": {"no": "6", "skill": "listening", "normalize": "money", "answers": ["55", "fifty-five"], "explain": "[Số tiền – Number] Đứng sau ký hiệu '£' đã có sẵn nên chỉ cần điền con số '55' (hoặc dạng gạch nối 'fifty-five' được tính là 1 từ)."}, "L17": {"no": "7", "skill": "listening", "answers": ["beginners"], "explain": "[Danh từ số nhiều – Plural Noun] Sau 'people who are' chỉ nhóm đối tượng mới bắt đầu phù hợp với lớp học → 'beginners'."}, "L18": {"no": "8", "skill": "listening", "requireCap": true, "answers": ["Kahui"], "explain": "[Tên riêng – Surname] Họ của người liên hệ 'Jason ___' được đánh vần trong audio. Tên riêng bắt buộc viết hoa chữ cái đầu → 'Kahui'."}, "L19": {"no": "9", "skill": "listening", "answers": ["battery"], "explain": "[Danh từ số ít – Singular Noun] Đứng sau 'check the' chỉ bộ phận cần kiểm tra của máy ảnh trước khi đến lớp → 'battery'."}, "L20": {"no": "10", "skill": "listening", "answers": ["show"], "explain": "[Danh từ số ít – Singular Noun] Đứng sau 'a local' chỉ hoạt động/triển lãm địa phương lớp nhiếp ảnh sẽ ghé thăm ở tuần cuối → 'show'."}, "L21": {"no": "11", "skill": "listening", "answers": ["C"], "explain": "[Trắc nghiệm – Multiple Choice] Quản lý khách sạn giới thiệu sự kiện sắp tới là một bữa tiệc (party) chứ không phải hội chợ hay đám cưới → chọn C."}, "L22": {"no": "12", "skill": "listening", "answers": ["B"], "explain": "[Trắc nghiệm – Số lượng] Nghe con số ước lượng khách tham dự (nằm trong khoảng 50 đến 100 người) → chọn B."}, "L23": {"no": "13", "skill": "listening", "answers": ["A"], "explain": "[Trắc nghiệm – Thời gian] Chú ý bẫy thời gian bắt đầu tiệc vs. giờ khách bắt đầu tới: khách bắt đầu đến lúc 7.15 → chọn A."}, "L24": {"no": "14", "skill": "listening", "answers": ["B"], "explain": "[Trắc nghiệm – Loại hình giải trí] Bẫy phủ định (ban nhạc/ảo thuật gia đã bị thay đổi hoặc không có), tiết mục chính thức là diễn viên hài (comedian) → chọn B."}, "L25": {"no": "15", "skill": "listening", "answers": ["C"], "explain": "[Nối nhân sự – Matching] Gary (C) là người phụ trách mời đồ uống cho khách khi mới đến."}, "L26": {"no": "16", "skill": "listening", "answers": ["E"], "explain": "[Nối nhân sự – Matching] Monica (E) đảm nhận việc cất áo khoác và mũ cho khách."}, "L27": {"no": "17", "skill": "listening", "answers": ["A"], "explain": "[Nối nhân sự – Matching] Susan (A) phụ trách hướng dẫn vị trí/chỉ đường cho khách."}, "L28": {"no": "18", "skill": "listening", "answers": ["ring a bell"], "explain": "[Cụm động từ nguyên mẫu – Verb Phrase, tối đa 3 từ] Sau trợ động từ 'will' cần động từ nguyên mẫu chỉ hành động báo hiệu khách di chuyển sang nhà hàng → 'ring a bell'."}, "L29": {"no": "19", "skill": "listening", "answers": ["lounge"], "explain": "[Danh từ chỉ địa điểm – Place Noun] Đứng sau 'in the' chỉ khu vực thứ hai đặt sơ đồ chỗ ngồi bên cạnh các bàn ăn → 'lounge'."}, "L30": {"no": "20", "skill": "listening", "answers": ["speeches", "speakers"], "explain": "[Danh từ số nhiều – Plural Noun] Đứng sau số lượng 'three' chỉ tổng số bài phát biểu / diễn giả trong buổi tiệc → 'speeches' hoặc 'speakers'."}, "R1": {"no": "1", "skill": "reading", "answers": ["C"], "explain": "[Đọc hiểu chi tiết] Đoạn 2 nêu rõ hai anh em giỏi sửa xe đạp và bắt đầu bán các mẫu thiết kế xe đạp của riêng họ ('selling their own designs') → chọn C."}, "R2": {"no": "2", "skill": "reading", "answers": ["A"], "explain": "[Đọc hiểu chi tiết] Đoạn 2 viết họ nghiên cứu loài chim và cách chim dùng cánh để điều khiển bay ('studied birds and how they used their wings') rồi áp dụng ý tưởng đó → chọn A."}, "R3": {"no": "3", "skill": "reading", "answers": ["D"], "explain": "[Đọc hiểu nguyên nhân] Đoạn 3 giải thích châu Âu cởi mở hơn với ý tưởng mới nên hai anh em chuyển sang đó năm 1908 để cố bán máy bay ('trying to sell their aeroplanes') → chọn D."}, "R4": {"no": "4", "skill": "reading", "answers": ["B"], "explain": "[Đọc hiểu chi tiết] Đoạn 1 mô tả đặc trưng tối giản trong kiến trúc của Ando là sử dụng chủ yếu bê tông ('mostly constructed with concrete') → chọn B."}, "R5": {"no": "5", "skill": "reading", "answers": ["A"], "explain": "[Đọc hiểu ý nghĩa] Đoạn 2 nhấn mạnh 'Despite his self-taught educational background, Ando went on to receive the Pritzker Prize' — điểm đáng chú ý là ông không học kiến trúc chính quy → chọn A."}, "R6": {"no": "6", "skill": "reading", "answers": ["B"], "explain": "[Đọc hiểu chi tiết] Đoạn 3 liệt kê các tác phẩm nổi tiếng nhất của ông, trong đó có 'the Church of Light in Osaka' (Imperial Hotel là của Frank Lloyd Wright) → chọn B."}, "R7": {"no": "7", "skill": "reading", "answers": ["D"], "explain": "[Đọc hiểu ý chính] Đoạn 1 & 3 đều nhấn mạnh ảnh hưởng từ Phật giáo, tâm linh ('spirituality', 'houses a heart and a spirit') trong triết lý thiết kế của ông → chọn D."}, "R8": {"no": "1", "skill": "reading", "answers": ["retronasal smell", "smell"], "explain": "[Cụm danh từ – tối đa 2 từ] Đoạn 1 đề cập yếu tố quan trọng nhất được các nhà khoa học gọi là 'retronasal smell' → 'retronasal smell' (hoặc 'smell')."}, "R9": {"no": "2", "skill": "reading", "answers": ["umami"], "explain": "[Danh từ – 1 từ] Đoạn 2 viết 'umami, or what is more commonly referred to as savory' → từ được gọi phổ biến là 'savoury' chính là 'umami'."}, "R10": {"no": "3", "skill": "reading", "answers": ["toxins"], "explain": "[Danh từ số nhiều – 1 từ] Đoạn 2 giải thích lưỡi tiến hóa để nhận diện nhanh chất độc ('identify toxins'), vốn thường có vị đắng hoặc chua gắt → 'toxins'."}, "R11": {"no": "4", "skill": "reading", "answers": ["internal scents", "internal smells"], "explain": "[Cụm danh từ – 2 từ] Đoạn 3 đối chiếu mũi chó săn nhận diện mùi bên ngoài, còn mũi người tiến hóa để nhận biết mùi bên trong ('detect internal scents') → 'internal scents' / 'internal smells'."}, "R12": {"no": "5", "skill": "reading", "answers": ["disciplines"], "explain": "[Danh từ số nhiều – 1 từ] Sau 'a number of' cần danh từ số nhiều. Đoạn 4 nêu Shepherd dùng từ này để kết nối các lĩnh vực ('link the disciplines') → 'disciplines'."}, "R13": {"no": "6", "skill": "reading", "answers": ["spatial map"], "explain": "[Cụm danh từ – 2 từ] Sau mạo từ 'a', đoạn 5 viết hệ thị giác dùng mô thức sáng tối để não tạo ra 'a spatial map' → 'spatial map'."}, "R14": {"no": "7", "skill": "reading", "answers": ["social life"], "explain": "[Cụm danh từ – 2 từ] Đoạn 6 đối chiếu khả năng nhận diện khuôn mặt là trung tâm cho niềm vui đời sống xã hội ('pleasures of social life') → 'social life'."}, "R15": {"no": "8", "skill": "reading", "answers": ["air molecules", "molecules"], "explain": "[Cụm danh từ – tối đa 2 từ] Đoạn 5 nêu các thụ thể ở sau mũi phát hiện 'the air molecules in our meals' → 'air molecules' (hoặc 'molecules')."}, "R16": {"no": "9", "skill": "reading", "answers": ["flavors", "flavours"], "explain": "[Danh từ số nhiều – 1 từ] Đoạn 5 cho biết từ các tín hiệu này não xây dựng nhận thức về 'specific flavors' → chấp nhận cả chính tả Mỹ 'flavors' và Anh 'flavours'."}, "R17": {"no": "10", "skill": "reading", "answers": ["memories"], "explain": "[Danh từ số nhiều – 1 từ] Đoạn 8 viết các kích thích mùi tạo thành 'odor objects' được lưu trữ dưới dạng ký ức ('stored as memories') → 'memories'."}, "R18": {"no": "11", "skill": "reading", "answers": ["prey"], "explain": "[Danh từ – 1 từ] Đoạn 8 nêu trong lịch sử khi tầm nhìn hạn chế ('visual information was scarce'), con người dùng khứu giác để phát hiện con mồi ('single out prey') → 'prey'."}, "R19": {"no": "12", "skill": "reading", "answers": ["chocolate"], "explain": "[Danh từ – 1 từ] Đoạn 9 so sánh phản ứng trước vị chua của chanh với biểu cảm chào đón tích cực dành cho sô-cô-la ('welcoming the smooth wonder of chocolate') → 'chocolate'."}, "R20": {"no": "13", "skill": "reading", "answers": ["appetites"], "explain": "[Danh từ số nhiều – 1 từ] Câu cuối bài nêu ứng dụng tích cực tương lai của neurogastronomy là điều chỉnh hương vị để kiểm soát cơn thèm ăn ('curb our appetites') → 'appetites'."}};
+  var READING_DATA = {"r1": {"passageTitle": "Wilbur and Orville Wright", "passageParagraphs": ["Wilbur and Orville Wright were the American inventors of the first aeroplane. Wilbur was the older of the two brothers, and they always had a close relationship. Their father, Milton Wright, often travelled for work, and he liked to bring back small toys for his children. When Wilbur was 11 years old, Milton brought a model aeroplane for his boys. The plane was made of wood and paper, and the brothers loved playing with it.", "As adults, Wilbur and Orville continued to be interested in mechanics and the technology behind how things work. In the 1890s, bicycles became popular in the country. The brothers were good at fixing bicycles and began selling their own designs. They also studied the work of German flyer Otto Lilienthal. But when Lilienthal died in a flying accident, the brothers decided to start their own experiments with flying. They studied birds and how they used their wings to control their flying. They used a similar idea to invent their first plane, and on 17 December 1903, they succeeded. They flew the plane in the air for 59 seconds.", "Many people, however, did not believe the brothers really flew an aeroplane. It had never been done before, and the American people didn’t think flying was possible. At that time, Europe was more open to new ideas. So, the brothers moved to Europe in 1908 and spent the next few years trying to sell their aeroplanes. It took Wilbur and Orville many years after their first flight to become famous, but their first 59-second flight changed the history of the world forever."], "questions": [{"id": "R1", "num": 1, "prompt": "What was one job the brothers had?", "options": [{"key": "A", "text": "Inventing new technology"}, {"key": "B", "text": "Working for their father"}, {"key": "C", "text": "Making bicycle designs"}, {"key": "D", "text": "Writing about flying"}]}, {"id": "R2", "num": 2, "prompt": "How did the brothers invent their first plane?", "options": [{"key": "A", "text": "They studied birds’ wings."}, {"key": "B", "text": "They used their bicycle designs."}, {"key": "C", "text": "They copied popular technology."}, {"key": "D", "text": "They used their first model aeroplane."}]}, {"id": "R3", "num": 3, "prompt": "Why did the brothers move to Europe?", "options": [{"key": "A", "text": "They always wanted to live in Europe."}, {"key": "B", "text": "They wanted to become famous around the world."}, {"key": "C", "text": "They knew a German flyer who could help them."}, {"key": "D", "text": "They believed they could sell their planes in Europe."}]}]}, "r2": {"passageTitle": "Tadao Ando", "passageParagraphs": ["Tadao Ando is a well-known Japanese architect whose style is marked by a clean minimal look. His work can often be recognised by a sense of simplicity and focuses on inner feeling rather than outward appearance. Having been exposed to the religious culture of Buddhism in Japan, Ando became aware of relating architecture to spirituality and nature. In order to practise the idea of simplicity, Ando’s architecture is mostly constructed with concrete and just a few other materials such as glass and steel.", "A remarkable fact about Ando is that he is a self-taught architect. He was first inspired by the work of architect Frank Lloyd Wright when he saw the Imperial Hotel on a trip to Tokyo in high school. After high school, Ando worked for a brief period as a professional boxer. He eventually decided to leave his boxing career to pursue architecture by taking evening classes to learn drawing and interior design. He visited buildings designed by renowned architects around the world before returning to Osaka in 1968 to establish his own design studio. Despite his self-taught educational background, Ando went on to receive the Pritzker Prize in 1995, widely recognised as architecture’s highest award. He has won other top awards in architecture, including the Praemium Imperiale, the Gold Medal of the Royal Institute of British Architects, and the Gold Medal of the American Institute of Architects.", "Ando has designed everything from homes to churches to museums. Some of his best-known works include the Church of Light in Osaka, the Water Temple in Awaji Island, the Hill of Buddha Temple in Sapporo, and the Punta Della Dogana Museum in Venice. No matter what kind of building he is designing, Ando uses the same approach. To him, each space is a residence that houses a heart and a spirit. His only job is to make that sentiment visible, which has always been his guiding philosophy."], "questions": [{"id": "R4", "num": 4, "prompt": "What is a distinguishing feature of Ando’s work?", "options": [{"key": "A", "text": "Complex design"}, {"key": "B", "text": "Use of concrete"}, {"key": "C", "text": "Physical beauty"}, {"key": "D", "text": "Relation to Japan"}]}, {"id": "R5", "num": 5, "prompt": "What is significant about the fact that Ando received the Pritzker Prize?", "options": [{"key": "A", "text": "Ando has had no formal education in architecture."}, {"key": "B", "text": "Ando doesn’t believe there should be prizes in architecture."}, {"key": "C", "text": "It is the highest award in architecture."}, {"key": "D", "text": "It is given to only a few architects."}]}, {"id": "R6", "num": 6, "prompt": "What is one of Ando’s best-known works?", "options": [{"key": "A", "text": "The Imperial Hotel"}, {"key": "B", "text": "The Church of Light"}, {"key": "C", "text": "The Praemium Imperiale"}, {"key": "D", "text": "The Royal Institute of British Architects"}]}, {"id": "R7", "num": 7, "prompt": "What is the main influence in Ando’s work?", "options": [{"key": "A", "text": "Works of famous architects"}, {"key": "B", "text": "Teachings in interior design"}, {"key": "C", "text": "His former boxing career"}, {"key": "D", "text": "His spiritual beliefs"}]}]}, "r3": {"passageTitle": "The Flavor of Pleasure", "passageSubtitle": "When it comes to celebrating the flavor of food, our mouth gets all the credit. But in truth, it is the nose that knows.", "passageParagraphs": ["No matter how much we talk about tasting our favorite flavors, relishing them really depends on a combined input from our senses that we experience through mouth, tongue and nose. The taste, texture, and feel of food are what we tend to focus on, but most important are the slight puffs of air as we chew our food - what scientists call 'retronasal smell'.", "Certainly, our mouths and tongues have taste buds, which are receptors for the five basic flavors: sweet, salty, sour, bitter, and umami, or what is more commonly referred to as savory. But our tongues are inaccurate instruments as far as flavor is concerned. They evolved to recognise only a few basic tastes in order to quickly identify toxins, which in nature are often quite bitter or acidly sour.", "All the complexity, nuance, and pleasure of flavor come from the sense of smell operating in the back of the nose. It is there that a kind of alchemy occurs when we breathe up and out the passing whiffs of our chewed food. Unlike a hound's skull with its extra long nose, which evolved specifically to detect external smells, our noses have evolved to detect internal scents. Primates specialise in savoring the many millions of flavor combinations that they can create for their mouths.", "Taste without retronasal smell is not much help in recognising flavor. Smell has been the most poorly understood of our senses, and only recently has neuroscience, led by Yale University's Gordon Shepherd, begun to shed light on its workings. Shepherd has come up with the term 'neurogastronomy' to link the disciplines of food science, neurology, psychology, and anthropology with the savory elements of eating, one of the most enjoyed of human experiences.", "In many ways, he is discovering that smell is rather like face recognition. The visual system detects patterns of light and dark and, building on experience, the brain creates a spatial map. It uses this to interpret the interrelationship of the patterns and draw conclusions that allow us to identify people and places. In the same way, we use patterns and ratios to detect both new and familiar flavors. As we eat, specialised receptors in the back of the nose detect the air molecules in our meals. From signals sent by the receptors, the brain understands smells as complex spatial patterns. Using these, as well as input from the other senses, it constructs the idea of specific flavors.", "This ability to appreciate specific aromas turns out to be central to the pleasure we get from food, much as our ability to recognise individuals is central to the pleasures of social life. The process is so embedded in our brains that our sense of smell is critical to our enjoyment of life at large. Recent studies show that people who lose the ability to smell become socially insecure, and their overall level of happiness plummets.", "Working out the role of smell in flavor interests food scientists, psychologists, and cooks alike. The relatively new discipline of molecular gastronomy, especially, relies on understanding the mechanics of aroma to manipulate flavor for maximum impact. In this discipline, chefs use their knowledge of the chemical changes that take place during cooking to produce eating pleasures that go beyond the 'ordinary'.", "However, whereas molecular gastronomy is concerned primarily with the food or 'smell' molecules, neurogastronomy is more focused on the receptor molecules and the brain's spatial images for smell. Smell stimuli form what Shepherd terms 'odor objects', stored as memories, and these have a direct link with our emotions. The brain creates images of unfamiliar smells by relating them to other more familiar smells. Go back in history and this was part of our survival repertoire; like most animals, we drew on our sense of smell, when visual information was scarce, to single out prey.", "Thus the brain's flavor-recognition system is a highly complex perceptual mechanism that puts all five senses to work in various combinations. Visual and sound cues contribute, such as crunching, as does touch, including the texture and feel of food on our lips and in our mouths. Then there are the taste receptors, and finally, the smell, activated when we inhale. The engagement of our emotions can be readily illustrated when we picture some of the wide-ranging facial expressions that are elicited by various foods - many of them hard-wired into our brains at birth. Consider the response to the sharpness of a lemon and compare that with the face that is welcoming the smooth wonder of chocolate.", "The flavor-sensing system, ever receptive to new combinations, helps to keep our brains active and flexible. It also has the power to shape our desires and ultimately our bodies. On the horizon we have the positive application of neurogastronomy: manipulating flavor to curb our appetites."]}};
+  var L3_MC = [{"num": 11, "prompt": "The next event at the hotel will be a", "options": [{"key": "A", "text": "trade fair."}, {"key": "B", "text": "wedding."}, {"key": "C", "text": "party."}], "id": "L21"}, {"num": 12, "prompt": "The number of guests will be", "options": [{"key": "A", "text": "less than 50."}, {"key": "B", "text": "from 50 to 100."}, {"key": "C", "text": "more than 100."}], "id": "L22"}, {"num": 13, "prompt": "Guests will start arriving at", "options": [{"key": "A", "text": "7.15."}, {"key": "B", "text": "7.30."}, {"key": "C", "text": "7.45."}], "id": "L23"}, {"num": 14, "prompt": "The entertainment will be a", "options": [{"key": "A", "text": "live band."}, {"key": "B", "text": "comedian."}, {"key": "C", "text": "magician."}], "id": "L24"}];
+  var L3_STAFF = [{"key": "A", "name": "Susan"}, {"key": "B", "name": "Ahmed"}, {"key": "C", "name": "Gary"}, {"key": "D", "name": "Olav"}, {"key": "E", "name": "Monica"}];
+  var L3_JOBS = [{"num": 15, "text": "offer drinks to guests", "id": "L25"}, {"num": 16, "text": "take guests' coats and hats", "id": "L26"}, {"num": 17, "text": "show guests where to go", "id": "L27"}];
+  var R3_SHORT = [{"num": 10, "prompt": "In what form does the brain store 'odor objects'?", "id": "R17"}, {"num": 11, "prompt": "When seeing was difficult, what did we use our sense of smell to find?", "id": "R18"}, {"num": 12, "prompt": "Which food item illustrates how flavour and positive emotion are linked?", "id": "R19"}, {"num": 13, "prompt": "What could be controlled in the future through flavour manipulation?", "id": "R20"}];
+
+  var SECTION_META = [
+    { id: "l1", tab: "Listening 1", ids: ["L1","L2","L3","L4","L5","L6","L7","L8","L9","L10"] },
+    { id: "l2", tab: "Listening 2", ids: ["L11","L12","L13","L14","L15","L16","L17","L18","L19","L20"] },
+    { id: "l3", tab: "Listening 3", ids: ["L21","L22","L23","L24","L25","L26","L27","L28","L29","L30"] },
+    { id: "r1", tab: "Reading 1",   ids: ["R1","R2","R3"] },
+    { id: "r2", tab: "Reading 2",   ids: ["R4","R5","R6","R7"] },
+    { id: "r3", tab: "Reading 3",   ids: ["R8","R9","R10","R11","R12","R13","R14","R15","R16","R17","R18","R19","R20"] }
+  ];
+
+  var PLACEMENT_LEVELS = [
+    {
+      min: 0, max: 19, name: "Foundation",
+      band: "Mục tiêu khởi điểm: Xây nền vững chắc (IELTS 0 → 4.5)",
+      advice: "<strong>Nhận xét:</strong> Bạn đang ở giai đoạn <strong>Foundation (Nền tảng)</strong>. Điểm ưu tiên lúc này là củng cố từ vựng cốt lõi, phát âm chuẩn và kỹ năng nghe bắt từ khóa trước khi luyện đề chuyên sâu.<br><br><em>Lưu ý học thuật:</em> Bài test này đánh giá Listening & Reading. Để xếp lớp chuẩn nhất, hãy đặt lịch <strong>Test Speaking & Writing 1-1 miễn phí (15 phút)</strong> với giáo viên Yena tại 21 Khu Đồi Trà hoặc Online."
+    },
+    {
+      min: 20, max: 35, name: "Beginner",
+      band: "Mục tiêu đề xuất: IELTS 4.5 → 5.5+",
+      advice: "<strong>Nhận xét:</strong> Bạn đạt trình độ <strong>Beginner (Sơ cấp)</strong> — đã có nền tảng tiếng Anh cơ bản để đọc hiểu ý chính và nghe thông tin quen thuộc. Bạn phù hợp vào lớp luyện kỹ thuật làm bài IELTS bài bản và mở rộng phản xạ 4 kỹ năng.<br><br><em>Lưu ý học thuật:</em> Kết quả này phản ánh kỹ năng Listening & Reading. Đặt lịch <strong>đánh giá Speaking & Writing 1-1 miễn phí</strong> tại Yena để nhận lộ trình cá nhân hóa."
+    },
+    {
+      min: 36, max: 44, name: "Intermediate",
+      band: "Mục tiêu đề xuất: IELTS 6.0 → 6.5+",
+      advice: "<strong>Nhận xét:</strong> Rất tốt! Bạn đang ở mức <strong>Intermediate (Trung cấp)</strong> với khả năng xử lý bài đọc học thuật và nghe chi tiết khá chắc. Giai đoạn này nên tập trung tối ưu chiến thuật tránh bẫy đề thi và đẩy điểm Speaking/Writing.<br><br><em>Lưu ý học thuật:</em> Đặt lịch <strong>Test Speaking & Writing 1-1 miễn phí</strong> tại Yena Đà Lạt để giáo viên kiểm tra đầy đủ 4 kỹ năng và chốt lộ trình bứt tốc."
+    },
+    {
+      min: 45, max: 50, name: "Advanced",
+      band: "Mục tiêu đề xuất: IELTS 7.0 – 8.0+",
+      advice: "<strong>Nhận xét:</strong> Xuất sắc! Bạn đạt trình độ <strong>Advanced (Nâng cao)</strong> — nền tảng Listening & Reading rất vững. Bạn sẵn sàng bước vào chương trình luyện đề chuyên sâu, tinh chỉnh tư duy học thuật và tiêu chí chấm điểm Writing/Speaking band 7.0+.<br><br><em>Lưu ý học thuật:</em> Đặt lịch <strong>chấm thử Speaking & Writing 1-1 miễn phí</strong> cùng giáo viên Yena để xác định chính xác band mục tiêu."
+    }
+  ];
+
+  var state = { submitted: false, activeIdx: 0, secondsLeft: 50 * 60, timerId: null, answers: {} };
+
+  var root = document.getElementById("yena-ielts-root");
+  var introEl = document.getElementById("yena-intro");
+  var quizArea = document.getElementById("yena-quiz-area");
+  var tabsEl = document.getElementById("yena-tabs");
+  var sectionsEl = document.getElementById("yena-sections");
+  var resultEl = document.getElementById("yena-result");
+  var progressPill = document.getElementById("yena-progress-pill");
+  var timerPill = document.getElementById("yena-timer-pill");
+  var prevBtn = document.getElementById("yena-prev-btn");
+  var nextBtn = document.getElementById("yena-next-btn");
+  var submitBtn = document.getElementById("yena-submit-btn");
+  var backResultBtn = document.getElementById("yena-back-result-btn");
+
+  function assetUrl(file) {
+    var base = YENA_CONFIG.ASSET_BASE_URL || "./assets/";
+    if (base && base.charAt(base.length - 1) !== "/") base += "/";
+    return base + file;
+  }
+
+  function esc(str) {
+    return String(str).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+
+  // Uniform placeholder "Answer X" (Feedback #2)
+  function blankInput(id, wide) {
+    var no = ITEMS[id].no;
+    return '<span class="yena-blank-wrap">' +
+      '<span class="yena-bnum">' + esc(no) + '</span>' +
+      '<input type="text" class="yena-inline-input' + (wide ? ' wide' : '') + '" data-qid="' + id + '" placeholder="Answer ' + esc(no) + '" autocomplete="off" spellcheck="false">' +
+    '</span>';
+  }
+
+  function audioCard(label, file) {
+    return '<div class="yena-audio-card">' +
+      '<div class="yena-audio-top">' +
+        '<span>🎧 Audio ' + esc(label) + ' (nhấn Play để nghe)</span>' +
+        '<div class="yena-speed-btns">' +
+          '<button type="button" class="yena-speed-btn" data-speed="0.8">0.8x</button>' +
+          '<button type="button" class="yena-speed-btn active" data-speed="1">1.0x</button>' +
+          '<button type="button" class="yena-speed-btn" data-speed="1.15">1.15x</button>' +
+        '</div>' +
+      '</div>' +
+      '<audio controls preload="metadata" src="' + esc(assetUrl(file)) + '">Trình duyệt của bạn không hỗ trợ phát audio.</audio>' +
+    '</div>';
+  }
+
+  function reviewSlot(secId) {
+    return '<div class="yena-review-box" id="yena-rev-' + secId + '">' +
+      '<div class="yena-review-title">📋 Chi tiết đáp án & giải thích</div>' +
+      '<div class="yena-rev-list"></div>' +
+    '</div>';
+  }
+
+  function buildL1Html() {
+    return '<div class="yena-sec-head">' +
+        '<h3>Listening — Exercise 1 (Questions 1–10)</h3>' +
+        '<p>Complete the form below.</p>' +
+        '<span class="yena-limit-badge">Write ONE WORD AND/OR A NUMBER for each answer.</span>' +
+      '</div>' +
+      audioCard("Listening 1", "listening-ex1.mp3") +
+      '<div class="yena-paper">' +
+        '<div class="yena-paper-banner">City Transport Lost Property Enquiry</div>' +
+        '<div class="yena-example-bar"><em>Example</em> &nbsp;—&nbsp; <strong>Main item lost:</strong> <em>suitcase</em></div>' +
+        '<div class="yena-paper-body">' +
+          '<div class="yena-form-row">' +
+            '<div class="yena-form-label">Description of main item:</div>' +
+            '<div class="yena-form-val">black with thin ' + blankInput("L1") + ' stripes</div>' +
+          '</div>' +
+          '<div class="yena-form-row">' +
+            '<div class="yena-form-label">Other items:</div>' +
+            '<div class="yena-form-val"><ul class="yena-form-list">' +
+              '<li>a set of ' + blankInput("L2") + ' keys</li>' +
+              '<li>some documents</li>' +
+              '<li>a ' + blankInput("L3") + ' in a box</li>' +
+              '<li>a blue ' + blankInput("L4") + '</li>' +
+            '</ul></div>' +
+          '</div>' +
+          '<div class="yena-form-subhead">Journey details</div>' +
+          '<div class="yena-form-row">' +
+            '<div class="yena-form-label">Date and time:</div>' +
+            '<div class="yena-form-val">2.00–2.30 pm on ' + blankInput("L5") + '</div>' +
+          '</div>' +
+          '<div class="yena-form-row">' +
+            '<div class="yena-form-label">Basic route:</div>' +
+            '<div class="yena-form-val">caller travelled from the ' + blankInput("L6") + ' to Highbury</div>' +
+          '</div>' +
+          '<div class="yena-form-row">' +
+            '<div class="yena-form-label">Mode of travel:</div>' +
+            '<div class="yena-form-val">caller thinks she left the suitcase in a ' + blankInput("L7") + '</div>' +
+          '</div>' +
+          '<div class="yena-form-subhead">Personal details</div>' +
+          '<div class="yena-form-row">' +
+            '<div class="yena-form-label">Name:</div>' +
+            '<div class="yena-form-val">Lisa ' + blankInput("L8") + '</div>' +
+          '</div>' +
+          '<div class="yena-form-row">' +
+            '<div class="yena-form-label">Address:</div>' +
+            '<div class="yena-form-val">15A ' + blankInput("L9") + ' Rd, Highbury</div>' +
+          '</div>' +
+          '<div class="yena-form-row">' +
+            '<div class="yena-form-label">Phone number:</div>' +
+            '<div class="yena-form-val">' + blankInput("L10", true) + '</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      reviewSlot("l1");
+  }
+
+  function buildL2Html() {
+    return '<div class="yena-sec-head">' +
+        '<h3>Listening — Exercise 2 (Questions 1–10)</h3>' +
+        '<p><strong>Questions 1–6:</strong> Complete the table below.</p>' +
+        '<span class="yena-limit-badge">Write NO MORE THAN ONE WORD AND/OR A NUMBER for each answer.</span>' +
+      '</div>' +
+      audioCard("Listening 2", "listening-ex2.mp3") +
+      '<div class="yena-paper">' +
+        '<div class="yena-paper-banner">Community Centre Evening Classes</div>' +
+        '<div class="yena-table-scroll">' +
+          '<table class="yena-table">' +
+            '<thead><tr><th>Class</th><th>Where</th><th>When</th><th>What to bring</th><th>Cost</th></tr></thead>' +
+            '<tbody>' +
+              '<tr>' +
+                '<td>Painting with watercolours</td>' +
+                '<td><em>Example</em><br>in the <em>hall</em></td>' +
+                '<td>at ' + blankInput("L11") + ' pm on Tuesdays</td>' +
+                '<td>water jar and set of ' + blankInput("L12") + '</td>' +
+                '<td>£45 – four classes</td>' +
+              '</tr>' +
+              '<tr>' +
+                '<td>Maori language</td>' +
+                '<td>the small room at the ' + blankInput("L13") + ' of the building</td>' +
+                '<td>starts in ' + blankInput("L14") + '</td>' +
+                '<td>small recorder</td>' +
+                '<td>£40 – five classes</td>' +
+              '</tr>' +
+              '<tr>' +
+                '<td>Digital photography</td>' +
+                '<td>room 9</td>' +
+                '<td>6 pm Wednesday evenings</td>' +
+                '<td>the ' + blankInput("L15") + ' for the camera</td>' +
+                '<td>£ ' + blankInput("L16") + ' – eight classes</td>' +
+              '</tr>' +
+            '</tbody>' +
+          '</table>' +
+        '</div>' +
+      '</div>' +
+      '<div class="yena-paper">' +
+        '<div class="yena-paper-body">' +
+          '<div class="yena-sec-head" style="margin-bottom:12px;">' +
+            '<p><strong>Questions 7–10:</strong> Complete the sentences below.</p>' +
+            '<span class="yena-limit-badge">Write ONE WORD ONLY for each answer.</span>' +
+          '</div>' +
+          '<div class="yena-sent-list">' +
+            '<div class="yena-sent-item">The watercolours class suits people who are ' + blankInput("L17") + '.</div>' +
+            '<div class="yena-sent-item">To find out about the Maori language class, contact Jason ' + blankInput("L18") + '.</div>' +
+            '<div class="yena-sent-item">For the photography class, check the ' + blankInput("L19") + ' for the camera.</div>' +
+            '<div class="yena-sent-item">There is a trip to a local ' + blankInput("L20") + ' in the final week of the photography class.</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      reviewSlot("l2");
+  }
+
+  function buildL3Html() {
+    var mcHtml = '<div class="yena-mc-grid">' + L3_MC.map(function(q) {
+      return '<div class="yena-mc-card" data-card-id="' + q.id + '">' +
+        '<div class="yena-mc-q">' + q.num + '. ' + esc(q.prompt) + '</div>' +
+        '<div class="yena-mc-opts">' +
+          q.options.map(function(o) {
+            return '<button type="button" class="yena-mc-opt" data-qid="' + q.id + '" data-val="' + o.key + '">' +
+              '<strong>' + o.key + '.</strong> <span>' + esc(o.text) + '</span>' +
+            '</button>';
+          }).join("") +
+        '</div>' +
+      '</div>';
+    }).join("") + '</div>';
+
+    var staffHtml = '<div class="yena-staff-box">' + L3_STAFF.map(function(s) {
+      return '<span><strong>' + s.key + '</strong> ' + esc(s.name) + '</span>';
+    }).join("") + '</div>';
+
+    var matchHtml = L3_JOBS.map(function(j) {
+      return '<div class="yena-match-row" data-card-id="' + j.id + '">' +
+        '<div class="yena-match-label"><span class="yena-bnum">' + j.num + '</span> ' + esc(j.text) + '</div>' +
+        '<div class="yena-choice-row">' +
+          ["A","B","C","D","E"].map(function(ch) {
+            return '<button type="button" class="yena-choice-pill" data-qid="' + j.id + '" data-val="' + ch + '">' + ch + '</button>';
+          }).join("") +
+        '</div>' +
+      '</div>';
+    }).join("");
+
+    return '<div class="yena-sec-head">' +
+        '<h3>Listening — Exercise 3 (Questions 11–20)</h3>' +
+        '<p><strong>Questions 11–14:</strong> Choose the correct letter, <strong>A, B or C</strong>.</p>' +
+      '</div>' +
+      audioCard("Listening 3", "listening-ex3.mp3") +
+      mcHtml +
+      '<div class="yena-paper">' +
+        '<div class="yena-paper-body">' +
+          '<div class="yena-sec-head" style="margin-bottom:12px;">' +
+            '<p><strong>Questions 15–17:</strong> Who will be responsible for the following jobs as the guests arrive? Choose <strong>THREE</strong> answers from the box (<strong>A–E</strong>).</p>' +
+          '</div>' +
+          staffHtml + matchHtml +
+        '</div>' +
+      '</div>' +
+      '<div class="yena-paper">' +
+        '<div class="yena-paper-banner">General instructions (Questions 18–20)</div>' +
+        '<div class="yena-paper-body">' +
+          '<span class="yena-limit-badge" style="margin:0 0 12px;">Write NO MORE THAN THREE WORDS for each answer.</span>' +
+          '<div class="yena-sent-list">' +
+            '<div class="yena-sent-item">In order to get the guests to move to the restaurant the hotel manager will ' + blankInput("L28", true) + '.</div>' +
+            '<div class="yena-sent-item">Seating plans will be placed on each table and also in the ' + blankInput("L29") + '.</div>' +
+            '<div class="yena-sent-item">There will be a total of three ' + blankInput("L30") + '.</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      reviewSlot("l3");
+  }
+
+  function buildReadingMcHtml(secId, title, data) {
+    var passageHtml = '<div class="yena-passage-pane">' +
+      '<h4>' + esc(data.passageTitle) + '</h4>' +
+      data.passageParagraphs.map(function(p) { return '<p>' + esc(p) + '</p>'; }).join("") +
+    '</div>';
+
+    var qsHtml = '<div>' + data.questions.map(function(q) {
+      return '<div class="yena-mc-card" data-card-id="' + q.id + '">' +
+        '<div class="yena-mc-q">' + q.num + '. ' + esc(q.prompt) + '</div>' +
+        '<div class="yena-mc-opts">' +
+          q.options.map(function(o) {
+            return '<button type="button" class="yena-mc-opt" data-qid="' + q.id + '" data-val="' + o.key + '">' +
+              '<strong>' + o.key + '.</strong> <span>' + esc(o.text) + '</span>' +
+            '</button>';
+          }).join("") +
+        '</div>' +
+      '</div>';
+    }).join("") + reviewSlot(secId) + '</div>';
+
+    return '<div class="yena-sec-head">' +
+        '<h3>' + esc(title) + '</h3>' +
+        '<p>Read the article carefully and choose the correct letter, <strong>A, B, C or D</strong>.</p>' +
+      '</div>' +
+      '<div class="yena-split">' + passageHtml + qsHtml + '</div>';
+  }
+
+  function buildR3Html() {
+    var d = READING_DATA.r3;
+    var passageHtml = '<div class="yena-passage-pane">' +
+      '<h4>' + esc(d.passageTitle) + '</h4>' +
+      (d.passageSubtitle ? '<div class="yena-passage-sub">' + esc(d.passageSubtitle) + '</div>' : '') +
+      d.passageParagraphs.map(function(p) { return '<p>' + esc(p) + '</p>'; }).join("") +
+    '</div>';
+
+    var q15 = '<div class="yena-paper">' +
+      '<div class="yena-paper-body">' +
+        '<p style="margin:0 0 6px;font-weight:800;color:var(--navy);">Questions 1–5: Complete the sentences below.</p>' +
+        '<span class="yena-limit-badge" style="margin:0 0 12px;">Choose NO MORE THAN TWO WORDS from the text for each answer.</span>' +
+        '<div class="yena-sent-list">' +
+          '<div class="yena-sent-item">According to scientists, the term ' + blankInput("R8", true) + ' characterises the most critical factor in appreciating flavour.</div>' +
+          '<div class="yena-sent-item">‘Savoury’ is a better-known word for ' + blankInput("R9") + '.</div>' +
+          '<div class="yena-sent-item">The tongue was originally developed to recognise the unpleasant taste of ' + blankInput("R10") + '.</div>' +
+          '<div class="yena-sent-item">Human nasal cavities recognise ' + blankInput("R11", true) + ' much better than external ones.</div>' +
+          '<div class="yena-sent-item">Gordon Shepherd uses the word ‘neurogastronomy’ to draw together a number of ' + blankInput("R12") + ' related to the enjoyment of eating.</div>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+
+    var q69 = '<div class="yena-paper">' +
+      '<div class="yena-paper-body">' +
+        '<p style="margin:0 0 6px;font-weight:800;color:var(--navy);">Questions 6–9: Complete the notes below.</p>' +
+        '<span class="yena-limit-badge" style="margin:0 0 12px;">Choose NO MORE THAN TWO WORDS from the text for each answer.</span>' +
+        '<div class="yena-flow-card">' +
+          '<div class="yena-flow-head">Face recognition</div>' +
+          '<div class="yena-flow-steps">' +
+            '<div class="yena-flow-step">patterns of dark and light are used to put together a ' + blankInput("R13") + '</div>' +
+            '<div class="yena-flow-down">↓</div>' +
+            '<div class="yena-flow-step">the brain identifies faces</div>' +
+            '<div class="yena-flow-down">↓</div>' +
+            '<div class="yena-flow-step">facial recognition is key to our enjoyment of ' + blankInput("R14") + '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="yena-flow-card">' +
+          '<div class="yena-flow-head">Smell</div>' +
+          '<div class="yena-flow-steps">' +
+            '<div class="yena-flow-step">receptors recognise the ' + blankInput("R15") + ' in food</div>' +
+            '<div class="yena-flow-down">↓</div>' +
+            '<div class="yena-flow-step">the brain identifies certain ' + blankInput("R16") + '</div>' +
+            '<div class="yena-flow-down">↓</div>' +
+            '<div class="yena-flow-step">smell is key to our enjoyment of food</div>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+
+    var q1013 = '<div class="yena-paper">' +
+      '<div class="yena-paper-body">' +
+        '<p style="margin:0 0 6px;font-weight:800;color:var(--navy);">Questions 10–13: Answer the questions below.</p>' +
+        '<span class="yena-limit-badge" style="margin:0 0 12px;">Choose NO MORE THAN ONE WORD from the text for each answer.</span>' +
+        '<div class="yena-sent-list">' +
+          R3_SHORT.map(function(q) {
+            return '<div class="yena-sent-item">' +
+              '<div style="margin-bottom:6px;"><strong>' + q.num + '.</strong> ' + esc(q.prompt) + '</div>' +
+              blankInput(q.id, true) +
+            '</div>';
+          }).join("") +
+        '</div>' +
+      '</div>' +
+    '</div>';
+
+    return '<div class="yena-sec-head">' +
+        '<h3>Reading — Exercise 3 (Questions 1–13)</h3>' +
+        '<p>Read the passage carefully and answer Questions 1–13.</p>' +
+      '</div>' +
+      '<div class="yena-split">' + passageHtml + '<div>' + q15 + q69 + q1013 + reviewSlot("r3") + '</div></div>';
+  }
+
+  // Strict IELTS grading engine (enforces word limits & capitalization on months/proper nouns)
+  function cleanBasic(raw, mode) {
+    var s = String(raw || "").trim().replace(/[’'`]/g, "'").replace(/\s+/g, " ");
+    if (mode === "digits") return s.replace(/[^0-9]/g, "");
+    if (mode === "time") return s.replace(/\s*(am|pm)\s*$/i, "").replace(/:/g, ".").replace(/\s+/g, " ").trim();
+    if (mode === "money") return s.replace(/[£$€,\s]/g, "").trim();
+    return s.replace(/[.,!?]+$/g, "").replace(/\s+/g, " ").trim();
+  }
+
+  function evaluateItem(item, rawUser) {
+    var trimmed = String(rawUser || "").trim();
+    if (!trimmed) return { status: "wrong", reason: "empty" };
+    var mode = item.normalize || "text";
+    var userClean = cleanBasic(trimmed, mode);
+    var userLow = userClean.toLowerCase();
+
+    var matchedLow = item.answers.some(function(ans) {
+      return cleanBasic(ans, mode).toLowerCase() === userLow;
+    });
+    if (!matchedLow) return { status: "wrong", reason: "mismatch" };
+
+    if (item.requireCap) {
+      // Accept exact Title Case match OR standard IELTS ALL CAPS (e.g. "13TH MAY", "AUGUST", "DOCHERTY")
+      var matchedCase = item.answers.some(function(ans) {
+        var cAns = cleanBasic(ans, mode);
+        return userClean === cAns || userClean === cAns.toUpperCase();
+      });
+      if (!matchedCase) return { status: "cap_error", reason: "capitalization" };
+    }
+    return { status: "correct", reason: "ok" };
+  }
+
+  function renderAll() {
+    tabsEl.innerHTML = SECTION_META.map(function(m, idx) {
+      return '<button type="button" class="yena-tab' + (idx === 0 ? ' active' : '') + '" data-tab-idx="' + idx + '">' +
+        esc(m.tab) + ' <span class="yena-count">0/' + m.ids.length + '</span></button>';
+    }).join("");
+
+    tabsEl.querySelectorAll(".yena-tab").forEach(function(btn) {
+      btn.addEventListener("click", function() {
+        switchTab(parseInt(btn.getAttribute("data-tab-idx"), 10));
+      });
+    });
+
+    var secHtmls = [
+      buildL1Html(),
+      buildL2Html(),
+      buildL3Html(),
+      buildReadingMcHtml("r1", "Reading — Exercise 1 (Questions 1–3)", READING_DATA.r1),
+      buildReadingMcHtml("r2", "Reading — Exercise 2 (Questions 4–7)", READING_DATA.r2),
+      buildR3Html()
+    ];
+
+    sectionsEl.innerHTML = secHtmls.map(function(html, idx) {
+      return '<div class="yena-section' + (idx === 0 ? ' active' : '') + '" data-sec-idx="' + idx + '">' + html + '</div>';
+    }).join("");
+
+    // Bind inline text inputs
+    sectionsEl.querySelectorAll(".yena-inline-input").forEach(function(inp) {
+      inp.addEventListener("input", function() {
+        state.answers[inp.getAttribute("data-qid")] = inp.value;
+        updateProgress();
+      });
+    });
+
+    // Bind MC & Matching buttons
+    sectionsEl.querySelectorAll(".yena-mc-opt, .yena-choice-pill").forEach(function(btn) {
+      btn.addEventListener("click", function() {
+        if (state.submitted) return;
+        var qid = btn.getAttribute("data-qid");
+        state.answers[qid] = btn.getAttribute("data-val");
+        sectionsEl.querySelectorAll('[data-qid="' + qid + '"]').forEach(function(b) {
+          b.classList.toggle("selected", b === btn);
+        });
+        updateProgress();
+      });
+    });
+
+    // Bind audio speed buttons
+    sectionsEl.querySelectorAll(".yena-audio-card").forEach(function(card) {
+      var audio = card.querySelector("audio");
+      card.querySelectorAll(".yena-speed-btn").forEach(function(btn) {
+        btn.addEventListener("click", function() {
+          var sp = parseFloat(btn.getAttribute("data-speed"));
+          if (audio) audio.playbackRate = sp;
+          card.querySelectorAll(".yena-speed-btn").forEach(function(b) { b.classList.toggle("active", b === btn); });
+        });
+      });
+    });
+  }
+
+  function updateProgress() {
+    var allKeys = Object.keys(ITEMS);
+    var answered = allKeys.filter(function(k) {
+      var v = state.answers[k];
+      return v !== undefined && String(v).trim() !== "";
+    }).length;
+    progressPill.textContent = "Đã làm: " + answered + " / " + allKeys.length;
+
+    SECTION_META.forEach(function(m, idx) {
+      var cnt = m.ids.filter(function(k) {
+        var v = state.answers[k];
+        return v !== undefined && String(v).trim() !== "";
+      }).length;
+      var badge = tabsEl.querySelector('[data-tab-idx="' + idx + '"] .yena-count');
+      if (badge) badge.textContent = cnt + "/" + m.ids.length;
+    });
+  }
+
+  function switchTab(idx) {
+    if (idx < 0 || idx >= SECTION_META.length) return;
+    sectionsEl.querySelectorAll("audio").forEach(function(a) { try { a.pause(); } catch(e) {} });
+    state.activeIdx = idx;
+    tabsEl.querySelectorAll(".yena-tab").forEach(function(t, i) { t.classList.toggle("active", i === idx); });
+    sectionsEl.querySelectorAll(".yena-section").forEach(function(s, i) { s.classList.toggle("active", i === idx); });
+    prevBtn.disabled = idx === 0;
+    nextBtn.style.display = idx === SECTION_META.length - 1 ? "none" : "inline-flex";
+    root.scrollIntoView({ behavior: "smooth", block: "start" });
+    syncLadiPageHeight();
+  }
+
+  function formatTime(sec) {
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s;
+  }
+
+  function startTimer() {
+    clearInterval(state.timerId);
+    timerPill.classList.remove("warn");
+    timerPill.textContent = "⏱ " + formatTime(state.secondsLeft);
+    state.timerId = setInterval(function() {
+      state.secondsLeft -= 1;
+      if (state.secondsLeft <= 300) timerPill.classList.add("warn");
+      if (state.secondsLeft <= 0) {
+        state.secondsLeft = 0;
+        timerPill.textContent = "⏱ 00:00";
+        clearInterval(state.timerId);
+        gradeTest(true);
+        return;
+      }
+      timerPill.textContent = "⏱ " + formatTime(state.secondsLeft);
+    }, 1000);
+  }
+
+  function gradeTest(autoFromTimer) {
+    if (state.submitted) return;
+    var allKeys = Object.keys(ITEMS);
+    var answeredCount = allKeys.filter(function(k) {
+      var v = state.answers[k];
+      return v !== undefined && String(v).trim() !== "";
+    }).length;
+
+    if (!autoFromTimer && answeredCount < allKeys.length) {
+      var ok = confirm("Bạn mới làm " + answeredCount + "/" + allKeys.length + " câu. Bạn vẫn muốn nộp bài và xem kết quả ngay chứ?");
+      if (!ok) return;
+    }
+
+    state.submitted = true;
+    clearInterval(state.timerId);
+    sectionsEl.querySelectorAll("audio").forEach(function(a) { try { a.pause(); } catch(e) {} });
+    sectionsEl.querySelectorAll(".yena-inline-input").forEach(function(inp) { inp.readOnly = true; });
+
+    var lScore = 0, rScore = 0;
+
+    SECTION_META.forEach(function(m) {
+      var revRows = [];
+      m.ids.forEach(function(qid) {
+        var item = ITEMS[qid];
+        var userVal = state.answers[qid] || "";
+        var ev = evaluateItem(item, userVal);
+
+        if (ev.status === "correct") {
+          if (item.skill === "listening") lScore++;
+          else rScore++;
+        }
+
+        // Highlight input or card
+        var inp = sectionsEl.querySelector('input[data-qid="' + qid + '"]');
+        if (inp) {
+          inp.classList.remove("is-correct", "is-wrong");
+          inp.classList.add(ev.status === "correct" ? "is-correct" : "is-wrong");
+        }
+        var card = sectionsEl.querySelector('[data-card-id="' + qid + '"]');
+        if (card) {
+          card.classList.remove("is-correct", "is-wrong");
+          card.classList.add(ev.status === "correct" ? "is-correct" : "is-wrong");
+        }
+
+        var ansDisplay = item.answers.join(" / ");
+        var cls = ev.status === "correct" ? "ok" : (ev.status === "cap_error" ? "cap" : "bad");
+        var headTxt = "";
+        if (ev.status === "correct") {
+          headTxt = "Câu " + item.no + ": ✓ Chính xác (" + esc(userVal.trim()) + ")";
+        } else if (ev.status === "cap_error") {
+          headTxt = "Câu " + item.no + ": ⚠ Chưa tính điểm (Lỗi viết hoa: \"" + esc(userVal.trim()) + "\") — Đáp án chuẩn: " + esc(ansDisplay);
+        } else {
+          headTxt = "Câu " + item.no + ": ✕ " + (userVal.trim() ? "Bạn điền \"" + esc(userVal.trim()) + "\"" : "Chưa điền") + " — Đáp án đúng: " + esc(ansDisplay);
+        }
+
+        revRows.push(
+          '<div class="yena-rev-item ' + cls + '">' +
+            '<div class="yena-rev-head">' + headTxt + '</div>' +
+            '<div class="yena-rev-exp">💡 ' + esc(item.explain) + '</div>' +
+          '</div>'
+        );
+      });
+
+      var revBox = document.getElementById("yena-rev-" + m.id);
+      if (revBox) {
+        revBox.querySelector(".yena-rev-list").innerHTML = revRows.join("");
+        revBox.classList.add("show");
+      }
+    });
+
+    var total = lScore + rScore;
+    var lv = PLACEMENT_LEVELS.find(function(x) { return total >= x.min && total <= x.max; }) || PLACEMENT_LEVELS[0];
+
+    document.getElementById("yena-res-level").textContent = "TRÌNH ĐỘ: " + lv.name.toUpperCase();
+    document.getElementById("yena-res-total").textContent = total + " / 50";
+    document.getElementById("yena-res-subtitle").textContent = lv.band;
+    document.getElementById("yena-res-listening").textContent = lScore + " / 30";
+    document.getElementById("yena-res-reading").textContent = rScore + " / 20";
+    document.getElementById("yena-res-advice").innerHTML = lv.advice;
+    document.getElementById("yena-cta-zalo-btn").href = YENA_CONFIG.ZALO_URL;
+
+    // Auto-fill LadiPage Form note/result field
+    try {
+      var summaryText = "IELTS Placement Test: " + total + "/50 (Listening " + lScore + "/30, Reading " + rScore + "/20) - Level: " + lv.name;
+      var noteFields = document.querySelectorAll('input[name*="note"], textarea[name*="note"], input[name*="message"], textarea[name*="message"], input[name*="ketqua"], input[name*="result"]');
+      noteFields.forEach(function(el) {
+        if (!el.closest("#yena-ielts-root")) el.value = summaryText;
+      });
+    } catch (e) {}
+
+    quizArea.classList.add("yena-hidden");
+    resultEl.classList.add("show");
+    root.scrollIntoView({ behavior: "smooth", block: "start" });
+    syncLadiPageHeight();
+  }
+
+  function resetTest() {
+    state.submitted = false;
+    state.answers = {};
+    state.secondsLeft = 50 * 60;
+    state.activeIdx = 0;
+    renderAll();
+    updateProgress();
+    resultEl.classList.remove("show");
+    quizArea.classList.remove("yena-hidden");
+    submitBtn.style.display = "inline-flex";
+    backResultBtn.classList.add("yena-hidden");
+    switchTab(0);
+    startTimer();
+  }
+
+  // Tự động giãn chiều cao khung Mã HTML & Section trên LadiPage
+  function syncLadiPageHeight() {
+    try {
+      var h = root.offsetHeight;
+      if (!h) return;
+      var ladiHtml = root.closest(".ladi-html-code, .ladi-html");
+      var ladiEl = root.closest(".ladi-element");
+      var ladiSec = root.closest(".ladi-section");
+      if (ladiHtml) ladiHtml.style.height = h + "px";
+      if (ladiEl) ladiEl.style.height = h + "px";
+      if (ladiSec) {
+        var topOffset = ladiEl ? ladiEl.offsetTop : 0;
+        ladiSec.style.height = (topOffset + h + 48) + "px";
+      }
+    } catch (e) {}
+  }
+
+  document.getElementById("yena-start-btn").addEventListener("click", function() {
+    introEl.classList.add("yena-hidden");
+    quizArea.classList.remove("yena-hidden");
+    startTimer();
+    switchTab(0);
+  });
+
+  prevBtn.addEventListener("click", function() { switchTab(state.activeIdx - 1); });
+  nextBtn.addEventListener("click", function() { switchTab(state.activeIdx + 1); });
+  submitBtn.addEventListener("click", function() { gradeTest(false); });
+
+  document.getElementById("yena-review-btn").addEventListener("click", function() {
+    resultEl.classList.remove("show");
+    quizArea.classList.remove("yena-hidden");
+    submitBtn.style.display = "none";
+    backResultBtn.classList.remove("yena-hidden");
+    switchTab(0);
+  });
+
+  backResultBtn.addEventListener("click", function() {
+    quizArea.classList.add("yena-hidden");
+    resultEl.classList.add("show");
+    root.scrollIntoView({ behavior: "smooth", block: "start" });
+    syncLadiPageHeight();
+  });
+
+  document.getElementById("yena-retry-btn").addEventListener("click", resetTest);
+
+  document.getElementById("yena-cta-form-btn").addEventListener("click", function() {
+    var target = document.querySelector(YENA_CONFIG.FORM_SECTION_SELECTOR);
+    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    else window.open(YENA_CONFIG.ZALO_URL, "_blank");
+  });
+
+  if (typeof ResizeObserver !== "undefined") {
+    new ResizeObserver(syncLadiPageHeight).observe(root);
+  }
+  window.addEventListener("load", syncLadiPageHeight);
+  window.addEventListener("resize", syncLadiPageHeight);
+
+  renderAll();
+  updateProgress();
+  setTimeout(syncLadiPageHeight, 100);
+})();
+</script>
+
+  </section>
+
+  <!-- Placement Scale Guide -->
+  <section id="thang-diem" class="lp-section" style="padding-top:16px;">
+    <div class="lp-container">
+      <div class="lp-sec-title">
+        <h2>Thang điểm xếp lớp IELTS tại Yena</h2>
+        <p>Điểm Listening &amp; Reading trên thang 50 là cơ sở tham khảo ban đầu, kết hợp đánh giá trực tiếp cùng giáo viên để chọn lớp phù hợp nhất.</p>
+      </div>
+      <div class="lp-grid-4">
+        <div class="lp-level-card lv1">
+          <span class="lp-lv-score">&lt; 20 / 50 điểm</span>
+          <div class="lp-lv-name">Foundation</div>
+          <div class="lp-lv-desc">Xây gốc phát âm, từ vựng thiết yếu &amp; ngữ pháp nền tảng (mục tiêu khởi điểm 0 → 4.5).</div>
+        </div>
+        <div class="lp-level-card lv2">
+          <span class="lp-lv-score">20 – 35 / 50 điểm</span>
+          <div class="lp-lv-name">Beginner</div>
+          <div class="lp-lv-desc">Củng cố 4 kỹ năng, làm quen các dạng bài IELTS cơ bản và phản xạ nghe–đọc (4.5 → 5.5+).</div>
+        </div>
+        <div class="lp-level-card lv3">
+          <span class="lp-lv-score">36 – 44 / 50 điểm</span>
+          <div class="lp-lv-name">Intermediate</div>
+          <div class="lp-lv-desc">Tăng tốc chiến thuật xử lý đề học thuật, tối ưu Writing &amp; Speaking (6.0 → 6.5+).</div>
+        </div>
+        <div class="lp-level-card lv4">
+          <span class="lp-lv-score">45 – 50 / 50 điểm</span>
+          <div class="lp-lv-name">Advanced</div>
+          <div class="lp-lv-desc">Luyện đề chuyên sâu theo tiêu chí chấm band cao, hướng tới IELTS 7.0 – 8.0+.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lead Capture / Consultation Form -->
+  <section id="SECTION_FORM" class="lp-section lp-form-sec">
+    <div class="lp-form-grid">
+      <div class="lp-form-copy">
+        <h2>Đăng ký nhận phân tích chi tiết &amp; Test Speaking 1-1 miễn phí</h2>
+        <p>Để lại thông tin bên cạnh — giáo viên Yena sẽ gửi nhận xét kỹ năng, lịch học thử lớp sĩ số nhỏ tại Đà Lạt (hoặc Online) và lộ trình đạt mục tiêu IELTS của bạn.</p>
+        <ul class="lp-contact-list">
+          <li>📍 Cơ sở: 21 Khu Đồi Trà (Ngã 5 Đại học), P. Lâm Viên, Đà Lạt</li>
+          <li>📞 Hotline / Zalo: 0917 41 61 91</li>
+          <li>🌐 Website: yena.edu.vn • Fanpage: Trung tâm Ngoại ngữ Yena Đà Lạt</li>
+        </ul>
+      </div>
+
+      <form class="lp-form-box" id="yena-lead-form">
+        <div class="lp-field-group">
+          <label for="lp-name">Họ và tên *</label>
+          <input id="lp-name" name="name" type="text" required placeholder="Nguyễn Văn A">
+        </div>
+        <div class="lp-field-group">
+          <label for="lp-phone">Số điện thoại / Zalo *</label>
+          <input id="lp-phone" name="phone" type="tel" required placeholder="09xx xxx xxx">
+        </div>
+        <div class="lp-field-group">
+          <label for="lp-goal">Mục tiêu &amp; hình thức học mong muốn</label>
+          <select id="lp-goal" name="goal">
+            <option value="IELTS 5.5 - 6.0 (Tại Đà Lạt)">IELTS 5.5 – 6.0 (Học trực tiếp tại Đà Lạt)</option>
+            <option value="IELTS 6.5+ (Tại Đà Lạt)">IELTS 6.5+ (Học trực tiếp tại Đà Lạt)</option>
+            <option value="IELTS Junior / Học sinh cấp 2-3">IELTS Junior / Học sinh cấp 2–3 tại Đà Lạt</option>
+            <option value="Học IELTS Online 1-1 / Nhóm nhỏ">Học IELTS Online nhóm nhỏ / 1-1</option>
+          </select>
+        </div>
+        <div class="lp-field-group">
+          <label for="lp-note">Kết quả bài Test (tự động điền sau khi nộp bài)</label>
+          <textarea id="lp-note" name="note" rows="2" placeholder="Sẽ tự động cập nhật điểm &amp; trình độ sau khi bạn bấm Nộp bài..."></textarea>
+        </div>
+        <button type="submit" class="lp-cta-btn lp-cta-primary" style="width:100%;padding:13px;">Gửi kết quả &amp; Đặt lịch tư vấn miễn phí →</button>
+        <div class="lp-form-status" id="yena-form-status"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="lp-footer">
+    <div class="lp-footer-inner">
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+        <span class="lp-footer-logo"><img src="data:image/jpeg;base64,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" alt="Yena Language Center"></span>
+        <div>
+          <strong style="color:#fff;">Trung tâm Ngoại ngữ Yena Đà Lạt</strong><br>
+          21 Khu Đồi Trà (Ngã 5 Đại học), P. Lâm Viên, Đà Lạt
+        </div>
+      </div>
+      <div>
+        Zalo/Hotline: <a href="https://zalo.me/0917416191" target="_blank" rel="noopener">0917 41 61 91</a> &nbsp;•&nbsp;
+        <a href="https://www.facebook.com/YenaLanguageDaLat" target="_blank" rel="noopener">Fanpage Facebook</a> &nbsp;•&nbsp;
+        <a href="https://yena.edu.vn" target="_blank" rel="noopener">yena.edu.vn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      // Nếu bạn muốn đổ data tự động về Google Sheets (Apps Script Web App), dán URL vào đây:
+      var FORM_WEBHOOK_URL = "";
+
+      var form = document.getElementById("yena-lead-form");
+      var statusEl = document.getElementById("yena-form-status");
+      if (!form) return;
+
+      form.addEventListener("submit", function(e) {
+        e.preventDefault();
+        var name = document.getElementById("lp-name").value.trim();
+        var phone = document.getElementById("lp-phone").value.trim();
+        var goal = document.getElementById("lp-goal").value;
+        var note = document.getElementById("lp-note").value.trim() || "Chưa nộp bài test";
+        var msg = "Đăng ký tư vấn IELTS Yena Đà Lạt\n- Họ tên: " + name + "\n- SĐT/Zalo: " + phone + "\n- Mục tiêu: " + goal + "\n- Kết quả: " + note;
+
+        if (FORM_WEBHOOK_URL) {
+          fetch(FORM_WEBHOOK_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ name: name, phone: phone, goal: goal, note: note, time: new Date().toISOString() })
+          }).catch(function() {});
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(msg).catch(function() {});
+        }
+
+        statusEl.innerHTML = "✓ Đã ghi nhận thông tin &amp; sao chép kết quả của bạn! Bấm nút dưới đây để gửi nhanh qua Zalo cô Yena nhận lịch Test Speaking miễn phí:<br><a href=\"https://zalo.me/0917416191\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;margin-top:8px;color:#18243E;background:#E3C55E;padding:7px 14px;border-radius:8px;text-decoration:none;font-weight:800;\">Mở Zalo 0917 41 61 91 &amp; Dán kết quả →</a>";
+        statusEl.classList.add("show");
+      });
+    })();
+  </script>
+</body>
+</html>
